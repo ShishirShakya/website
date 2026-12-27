@@ -1,16 +1,19 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Links from '../../../components/Links.astro';
-import { notes, authorsHtml, topics, statusLabel } from '../../../lib/content.mjs';
+import { notes, authorsHtml, topics, statusLabel, topicsFor, topicUrl, relatedNotes, noteUrl } from '../../../lib/content.mjs';
+import { noteSchema } from '../../../lib/schema.mjs';
 
 export function getStaticPaths() {
   return notes.map((note) => ({ params: { slug: note.slug }, props: { note } }));
 }
 const { note } = Astro.props;
 const p = note.publication;
-const topic = topics.find((t) => t.id === p.topics[0]);
+const area = topics.find((t) => t.id === p.topics[0]);
+const pages = topicsFor(p);
+const related = relatedNotes(note);
 ---
-<Base title={`${note.title} (Paper note)`} description={note.description}>
+<Base title={`${note.title} (Paper note)`} description={note.description} jsonld={noteSchema(note)} ogType="article">
   <article>
     <p class="kicker"><a href="/policy/#paper-notes">Paper note</a></p>
     <h1>{note.title}</h1>
@@ -21,6 +24,15 @@ const topic = topics.find((t) => t.id === p.topics[0]);
       <Links pub={p} note={false} />
     </div>
     <div class="prose note" set:html={note.html} />
-    <p class="ui" style="margin-top:2.5rem"><a href={`/research/?topic=${topic.id}#publications`}>More research: {topic.label}</a></p>
   </article>
+  <aside aria-labelledby="related-notes">
+    <h2 id="related-notes">Related research</h2>
+    <ul class="links" data-topic-links>
+      {pages.map((t) => <li><a href={topicUrl(t.slug)}>{t.title}</a></li>)}
+      <li><a href={`/research/?topic=${area.id}#publications`}>More research: {area.label}</a></li>
+    </ul>
+    <ul class="plain-list" data-related-notes>
+      {related.map((r) => <li><a href={noteUrl(r.slug)}>{r.title}</a><p class="muted">{r.headline}</p></li>)}
+    </ul>
+  </aside>
 </Base>

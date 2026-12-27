@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { pageSchema } from '../lib/schema.mjs';
 import Pub from '../components/Pub.astro';
 import Section from '../components/Section.astro';
 import { publications, essay, essayUrl } from '../lib/content.mjs';
@@ -28,7 +29,7 @@ const edu = publications.filter((p) => p.topics.includes('education'));
 const views = ['2026-09-12-stop-policing-ai-use', '2026-09-06-road-from-2022-to-2028', '2026-09-06-fuqed', '2026-08-31-economics-minor'].map(essay);
 const menteePapers = publications.filter((p) => /Kanimian|Nepal, T\.|Beniwal|Bretschneider Fries|Ammons/.test(p.authors));
 ---
-<Base title="Teaching" description="Courses, open course materials, assessment approach, education research, and mentorship by Shishir Shakya.">
+<Base title="Teaching economics and AI assessment" jsonld={pageSchema('Teaching', '/teaching/')} description="Courses, open course materials, assessment approach, education research, and mentorship by Shishir Shakya.">
   <h1>Teaching</h1>
   <p class="lede">I teach quantitative economics and study how course design and assessment affect what students learn.</p>
   <ul class="jump">
@@ -80,6 +81,7 @@ const menteePapers = publications.filter((p) => /Kanimian|Nepal, T\.|Beniwal|Bre
   </ul>
 
   <h2 id="education-research">Education research</h2>
+  <p class="ui"><a href="/topics/ai-and-assessment/">AI and assessment in higher education</a></p>
   <ul class="pub-list">{edu.map((p) => <Pub pub={p} />)}</ul>
 
   <h2 id="mentorship">Mentorship</h2>

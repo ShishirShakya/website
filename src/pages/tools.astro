@@ -1,11 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { pageSchema } from '../lib/schema.mjs';
 import Section from '../components/Section.astro';
 
 const software = (s) => s.split('\n').filter((l) => !l.startsWith('- **MyMeritGuide**')).join('\n');
 const expertise = (s) => s.split('\n').filter((l) => !l.startsWith('- Ed-tech')).join('\n');
 ---
-<Base title="AI and Tools" description="MyMeritGuide and the AI and research software Shishir Shakya builds for teaching and research.">
+<Base title="AI and research tools" jsonld={pageSchema('AI and Tools', '/tools/')} description="MyMeritGuide and the AI and research software Shishir Shakya builds for teaching and research.">
   <h1>AI and Tools</h1>
   <p class="lede">I build AI systems and research software for teaching, evidence synthesis, and policy research.</p>
 

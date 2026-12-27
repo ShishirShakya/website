@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { pageSchema } from '../lib/schema.mjs';
 import Section from '../components/Section.astro';
 import { site } from '../lib/content.mjs';
 
@@ -12,7 +13,7 @@ const parts = [
   ['presentations', 'Presentations', 'presentations'],
 ];
 ---
-<Base title="CV" description="Curriculum vitae of Shishir Shakya, Assistant Professor of Economics at Appalachian State University.">
+<Base title="Curriculum vitae" jsonld={pageSchema('CV', '/cv/')} description="Curriculum vitae of Shishir Shakya, Assistant Professor of Economics at Appalachian State University.">
   <h1>CV</h1>
   <p class="lede">{site.name}, {site.role}, {site.affiliation}.</p>
   <ul class="actions">

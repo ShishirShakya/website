@@ -1,0 +1,98 @@
+# Topic pages. Each answers one question using findings from the listed publications.
+# publications: ids from data/publications.yml.
+
+- slug: scope-of-practice
+  title: Scope of practice and healthcare access
+  question: Does expanding scope of practice improve access to healthcare?
+  description: Evidence on how scope-of-practice and licensing rules affect where healthcare providers work and who gets care.
+  answer:
+    - My research finds that providers tend to move toward states with broader practice authority, and that some expansions increase access to care. Physician assistants are about 3 percentage points more likely to relocate to states with optimal scope-of-practice laws, and Idaho's pharmacist prescriptive authority increased Medicare Part D fills for albuterol and insulin pen needles.
+    - On safety, nurse practitioners who gained full autonomy did not change their opioid prescribing. Some of these studies are descriptive, so each note below states its limits.
+  publications: [np-sop-opioid-prescribing, pa-scope-interstate-relocation, pharmacist-idaho, aprn-fpa-border, np-fpa-diversity-access, np-sop-medicare-mobility, nurse-licensure-compact-mobility, military-spouse-rn-licensing, anti-moc-elderly-physician-supply, physical-therapy-compact, mental-health-suicide-jpam]
+  related:
+    - label: Nurse Practitioner Full Practice Authority and Access to Primary Care in North Carolina
+      url: https://csorwvu.com/np_full_practice_authority_nc/
+    - label: Maryland's health care lesson for Pennsylvania
+      url: https://www.commonwealthfoundation.org/wp-content/uploads/2022/11/Expanding-Health-Care-Access.pdf
+    - label: Rural health care access in North Dakota
+      url: https://www.ndsu.edu/fileadmin/challeyinstitute/Research_Briefs/Rural_Health_Care_Access.pdf
+
+- slug: certificate-of-need
+  title: Certificate-of-Need laws
+  question: How do Certificate-of-Need laws affect access to care?
+  description: Research on Certificate-of-Need laws, access to substance use treatment, and healthcare spending.
+  answer:
+    - Counties in states with substance use Certificate-of-Need laws that border counties without them have about 10 percent less spatial access to treatment facilities. Access to buprenorphine and naltrexone services was 6 to 11 percent lower, while access to federally certified opioid treatment programs was 6 percent higher.
+    - A second study examines what happens to healthcare spending when states repeal Certificate-of-Need laws.
+  publications: [sud-certificate-of-need, con-repeal-spending]
+
+- slug: opioid-policy
+  title: Opioid policy and prescription monitoring
+  question: Do prescription drug monitoring programs reduce opioid prescribing?
+  description: Evidence on prescription drug monitoring programs, Medicaid expansion, and cross-border opioid prescribing.
+  answer:
+    - Mandatory prescription drug monitoring programs reduce opioid prescribing, but the effect is uneven. Counties in must-access states dispense about 5.5 fewer retail opioid prescriptions per 100 people. Sales of hydrocodone, hydromorphone, and morphine fall, while oxycodone shows no significant change.
+    - The drop is larger near borders with states that have voluntary programs, which is consistent with patients crossing state lines to fill prescriptions.
+  publications: [pdmp-opioid-prescribing, must-access-pdmp-retail-opioids, prescription-opioid-spillovers, medicaid-expansion-opioid-supply, np-sop-opioid-prescribing, sud-certificate-of-need]
+
+- slug: mental-health-access
+  title: Mental health access and suicide
+  question: Does better access to mental health care reduce suicide?
+  description: Causal evidence on mental health provider access, psychologist prescriptive authority, and suicide rates.
+  answer:
+    - A 10 percent improvement in access to mental health providers reduces suicide rates by 3 percent, or 1.6 fewer suicides per 100,000 people. The study uses state laws granting psychologists prescriptive authority.
+    - The result reflects psychologists and psychiatrists working together. When psychologist supply is isolated, the effect is not statistically significant.
+  publications: [mental-health-suicide-jpam]
+  related:
+    - label: Reduce Suicide Rates by Expanding Psychologists' Prescriptive Authority
+      url: https://www.archbridgeinstitute.org/reduce-suicide-rates-by-expanding-psychologists-prescriptive-authority/
+
+- slug: ai-and-assessment
+  title: AI and assessment in higher education
+  question: Can AI improve learning, and how should teachers assess it?
+  description: Research and teaching practice on AI tutoring, grading, and oral assessment in college courses.
+  answer:
+    - An experimental study of AI-enhanced study groups finds that carefully designed AI tutoring can improve learning when it helps students reason instead of giving them answers.
+    - In my own teaching, I use oral and written examinations to see what students understand. MyMeritGuide, where I am the Founding Engineer, supports AI-assisted oral exams.
+  publications: [genai-study-groups, grading-policy-email-nudges]
+  related:
+    - label: We designed an AI tutor that helps college students reason rather than give them answers
+      url: https://theconversation.com/we-designed-an-ai-tutor-that-helps-college-students-reason-rather-than-give-them-answers-276584
+    - label: MyMeritGuide
+      url: /tools/#mymeritguide
+  essays: [2026-09-12-stop-policing-ai-use, 2026-09-06-road-from-2022-to-2028, 2026-09-06-fuqed, 2026-09-14-economics-of-ai-slop]
+
+- slug: healthcare-markets
+  title: Hospitals and access to care
+  question: How do hospital ownership and distance to care affect patients?
+  description: Research on hospital ownership, closures, and maternity care deserts.
+  answer:
+    - Longer driving distance to obstetric and gynecological providers was associated with worse maternal and infant health results in North Carolina.
+    - For-profit hospitals have charge-to-cost ratios about 161 percent higher than governmental hospitals, and ratios rise when hospitals become for-profit.
+  publications: [maternity-care-deserts-nc, hospital-ownership-charge-cost, hospital-closure-ownership-profits, con-repeal-spending]
+
+- slug: institutions
+  title: Institutions and political economy
+  question: How do revolutions and political institutions shape economies?
+  description: Research on revolutions, social movements, regime change, and economic freedom.
+  answer:
+    - Nonviolent campaigns that achieve lasting success are associated with substantial improvements in liberal democracy, rule of law, and civil liberties. Violent campaigns show weaker and more ambiguous effects.
+    - Nonviolent revolutions also show consistent gains in women's political empowerment and civil liberties.
+  publications: [social-movements-market-legitimacy, women-successful-revolution, revolutions-corruption, covert-regime-change-ideology, development-costs-revolution, economic-freedom-startups, vermont-abortion-bill, vermont-anti-fracking, federal-regulations-energy-output, nepal-quotas-reservations-equity]
+
+- slug: regional-economics
+  title: Regional, energy, and development economics
+  question: How do local shocks and energy markets affect communities?
+  description: Research on disasters, energy markets, productivity, and local economies.
+  answer:
+    - Nepal's 2015 earthquake increased out-migration by 1.5 percentage points in severely affected districts.
+    - States with intense fracking booms saw significantly more crime after 2007, an effect specific to rural states.
+  publications: [nepal-earthquake-labor-migration, fracking-boom-rural-crime, shale-revolution-drilling, shale-environmental-policy, public-libraries-crime-kc, town-gown-touchdowns, productivity-spillovers-compensation, spatial-spillovers-productivity-gap, crowdfunding-temporal-actions, lumber-futures-announcement, electricity-consumption-nepal]
+
+- slug: reproducibility
+  title: Reproducibility in the social sciences
+  question: Can published social science findings be reproduced and replicated?
+  description: Contributions to the SCORE project on reproducibility and replicability in the social and behavioural sciences.
+  answer:
+    - I contributed to the Systematizing Confidence in Open Research and Evidence (SCORE) project, which examined whether published social and behavioural science findings can be reproduced from the original data and code and replicated with new data.
+  publications: [score-replicability-nature, score-reproducibility-nature, score-bersani-doherty-replication]

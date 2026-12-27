@@ -21,10 +21,9 @@ const tasks = [
     return res.ok() && res.headers()['content-type'].includes('pdf');
   }],
   ['find a paper by topic', async () => {
-    await page.getByRole('link', { name: 'Education and AI' }).click();
-    await page.waitForURL(/topic=education/);
-    const shown = await page.locator('#pub-list .pub:visible').count();
-    return shown > 0 && shown < 10;
+    await page.getByRole('link', { name: 'AI and assessment in higher education' }).click();
+    await page.waitForURL(/\/topics\/ai-and-assessment\//);
+    return (await page.locator('.pub').count()) > 0;
   }],
   ['find a policy brief', async () => {
     await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Policy' }).click();
@@ -70,7 +69,7 @@ await phone.getByRole('button', { name: 'Menu' }).click();
 await phone.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Research' }).click();
 await phone.waitForURL(/\/research\/$/);
 
-const routes = ['/', '/research/', '/policy/', '/teaching/', '/tools/', '/writing/', '/cv/',
+const routes = ['/', '/research/', '/topics/', '/topics/ai-and-assessment/', '/policy/', '/teaching/', '/tools/', '/writing/', '/cv/',
   '/policy/notes/2023-05-01-pdmp-opioid-prescribing/', '/writing/2025-10-19-eye-for-eye/', '/writing/2026-08-31-economics-minor/', '/writing/2025-07-27-meaning-of-life/'];
 for (const r of routes) {
   await phone.goto(base + r);

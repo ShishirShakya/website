@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "check:site": "node checks/site.mjs",
     "check:crossref": "node checks/crossref.mjs",
-    "check:browser": "node checks/browser.mjs"
+    "check:browser": "node checks/browser.mjs",
+    "check:discoverability": "node checks/discoverability.mjs"
   },
   "dependencies": {
     "astro": "7.5.3",

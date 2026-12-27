@@ -1,0 +1,28 @@
+# Weekly report of publication record gaps, shown in the run summary.
+name: discoverability
+
+on:
+  schedule:
+    - cron: '0 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          check-latest: true
+          cache: npm
+      - run: npm ci
+      - name: ORCID report
+        run: npm run -s check:discoverability | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Crossref report
+        run: |
+          echo '## Crossref differences' >> "$GITHUB_STEP_SUMMARY"
+          npm run -s check:crossref 2>&1 | sed 's/^/- /' | tee -a "$GITHUB_STEP_SUMMARY"

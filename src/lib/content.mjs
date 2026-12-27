@@ -15,6 +15,16 @@ export const site = {
   orcid: 'https://orcid.org/0000-0002-6272-6654',
   scholar: 'https://scholar.google.com/citations?user=mvYtqK8AAAAJ&hl=en',
   cv: '/cv.pdf',
+  profiles: [
+    'https://orcid.org/0000-0002-6272-6654',
+    'https://scholar.google.com/citations?user=mvYtqK8AAAAJ&hl=en',
+    'https://ideas.repec.org/f/psh1252.html',
+    'https://openalex.org/A5059316632',
+    'https://economics.appstate.edu/directory/shishir-shakya-phd',
+    'https://theconversation.com/profiles/shishir-shakya-2611985',
+    'https://www.ndsu.edu/people/shishir-shakya',
+    'https://www.archbridgeinstitute.org/shishir-shakya/',
+  ],
   description:
     'Shishir Shakya is an applied economist at Appalachian State University who studies how regulation shapes healthcare access and outcomes.',
 };
@@ -91,6 +101,7 @@ function loadDir(dir) {
         description: plain(meta.description),
         date: String(meta.date),
         status: meta.status,
+        tags: meta.tags ?? [],
         body: content,
         html: render(content, dir),
       };
@@ -100,8 +111,9 @@ function loadDir(dir) {
 export const notes = loadDir('book/paper-notes').map((n) => {
   const publication = publications.find((p) => p.note === n.slug);
   if (!publication) throw new Error(`Paper note ${n.slug} has no publication`);
-  const finding = n.body.match(/### Main finding\s+([\s\S]*?)\n\s*\n/)?.[1] ?? '';
-  return { ...n, publication, finding: plain(finding).replace(/\*/g, '') };
+  const finding = plain(n.body.match(/### Main finding\s+([\s\S]*?)\n\s*\n/)?.[1] ?? '').replace(/\*/g, '');
+  const headline = finding.split(/(?<=[a-z0-9)%])\.\s/)[0].replace(/\.?$/, '.');
+  return { ...n, publication, finding, headline };
 });
 for (const p of publications) {
   if (p.note && !notes.some((n) => n.slug === p.note)) throw new Error(`Missing Paper note ${p.note}`);
@@ -117,6 +129,28 @@ export const essay = (slug) => {
   if (!e) throw new Error(`Unknown essay ${slug}`);
   return e;
 };
+
+export const topicUrl = (slug) => `/topics/${slug}/`;
+export const topicPages = parse(read('data/topics.yml')).map((t) => ({
+  ...t,
+  items: t.publications.map(byId),
+  essayItems: (t.essays ?? []).map(essay),
+}));
+export const topicsFor = (p) => topicPages.filter((t) => t.publications.includes(p.id));
+
+export function relatedNotes(note, count = 3) {
+  const mine = new Set(topicsFor(note.publication).map((t) => t.slug));
+  const score = (o) =>
+    topicsFor(o.publication).filter((t) => mine.has(t.slug)).length * 3 +
+    o.publication.topics.filter((t) => note.publication.topics.includes(t)).length * 2 +
+    o.tags.filter((t) => note.tags.includes(t)).length;
+  return notes
+    .filter((o) => o !== note)
+    .map((o) => [score(o), o])
+    .sort((a, b) => b[0] - a[0])
+    .slice(0, count)
+    .map(([, o]) => o);
+}
 
 export function section(name, { shift = 0, filter } = {}) {
   const { data: meta, body } = parseFile(read(`book/cv/${name}.md`));

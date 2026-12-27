@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import Links from '../../components/Links.astro';
+import { topicPages, noteFor, noteUrl, essayUrl, authorsHtml } from '../../lib/content.mjs';
+import { topicSchema } from '../../lib/schema.mjs';
+
+export function getStaticPaths() {
+  return topicPages.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+---
+<Base title={t.title} description={t.description} jsonld={topicSchema(t)}>
+  <p class="kicker"><a href="/topics/">Research topics</a></p>
+  <h1>{t.title}</h1>
+  <h2 class="question">{t.question}</h2>
+  <div class="prose">
+    {t.answer.map((a) => <p>{a}</p>)}
+  </div>
+
+  <h2>Evidence</h2>
+  <ul class="pub-list">
+    {t.items.map((p) => {
+      const n = noteFor(p.id);
+      return (
+        <li class="pub">
+          <h3 class="pub-title">{n ? <a href={noteUrl(n.slug)}>{p.title}</a> : p.title}</h3>
+          <p class="pub-meta"><span set:html={authorsHtml(p.authors)} /> <em>{p.venue}</em>{p.year && <>, {p.year}</>}</p>
+          {n && <p>{n.headline}</p>}
+          <Links pub={p} />
+        </li>
+      );
+    })}
+  </ul>
+
+  {t.related && (
+    <>
+      <h2>Related writing</h2>
+      <ul class="prose">{t.related.map((r) => <li><a href={r.url}>{r.label}</a></li>)}</ul>
+    </>
+  )}
+
+  {t.essayItems.length > 0 && (
+    <>
+      <h2>My views</h2>
+      <p class="muted">These essays are personal views, not research claims.</p>
+      <ul class="plain-list">
+        {t.essayItems.map((e) => <li><a href={essayUrl(e.slug)}>{e.title}</a><p class="muted">{e.description}</p></li>)}
+      </ul>
+    </>
+  )}
+
+  <p class="ui" style="margin-top:2.5rem"><a href="/research/">All research</a></p>
+</Base>

@@ -1,24 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Links from '../components/Links.astro';
-import { site, featured, topics, publications, byId, noteUrl } from '../lib/content.mjs';
+import { site, featured, topicPages, topicUrl, publications, byId, noteUrl } from '../lib/content.mjs';
+import { homeSchema } from '../lib/schema.mjs';
 
-const jsonld = {
-  '@context': 'https://schema.org',
-  '@type': 'ProfilePage',
-  url: `${site.url}/`,
-  mainEntity: {
-    '@type': 'Person',
-    name: site.name,
-    url: `${site.url}/`,
-    jobTitle: site.role,
-    affiliation: { '@type': 'Organization', name: site.affiliation },
-    image: `${site.url}/files/headshot.webp`,
-    email: `mailto:${site.email}`,
-    sameAs: [site.orcid, site.scholar],
-    knowsAbout: ['Health economics', 'Healthcare workforce and regulation', 'Causal inference', 'Substance use policy', 'Institutional economics'],
-  },
-};
+const jsonld = homeSchema();
 const genai = byId('genai-study-groups');
 ---
 <Base jsonld={jsonld}>
@@ -55,16 +41,19 @@ const genai = byId('genai-study-groups');
   </section>
 
   <section aria-labelledby="areas">
-    <h2 id="areas">Research areas</h2>
+    <h2 id="areas">Research topics</h2>
     <ul class="cards">
-      {topics.map((t) => (
+      {topicPages.slice(0, 6).map((t) => (
         <li class="card">
-          <h3><a href={`/research/?topic=${t.id}#publications`}>{t.label}</a></h3>
-          <p class="muted small">{t.blurb}</p>
+          <h3><a href={topicUrl(t.slug)}>{t.title}</a></h3>
+          <p class="muted small">{t.question}</p>
         </li>
       ))}
     </ul>
-    <p class="ui" style="margin-top:1rem"><a href="/policy/">Policy briefs and findings for policy readers</a></p>
+    <ul class="links" style="margin-top:1rem">
+      <li><a href="/topics/">All research topics</a></li>
+      <li><a href="/policy/">Policy briefs and findings for policy readers</a></li>
+    </ul>
   </section>
 
   <section aria-labelledby="teaching-ai">
