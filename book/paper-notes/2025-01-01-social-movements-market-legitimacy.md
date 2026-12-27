@@ -8,15 +8,10 @@ tags:
   - institutions
   - markets
   - collective-action
-publication_id: shakya-2025-social-movements-market
 status: verified
 ---
 
 # Social movements and market legitimacy
-
-Explainer of Shakya et al. (2025), *Journal of Economic Behavior & Organization*. Not the journal article.
-
-**Citation**: Shakya, S. and Ammons, J. (2025). The Invisible Hand Meets the Raised Fist: Social Movements and Market Legitimacy. *Journal of Economic Behavior & Organization*. [Free PDF](https://www.dropbox.com/scl/fi/gqvbgmgf2midszre44cyf/The-Invisible-Hand-Meets-the-Raised-Fist.pdf?rlkey=fg7jdpiv4w9xlw5tgoyl66j4s&st=0bttotm2&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ V-Dem (Varieties of Democracy) dataset and NAVCO (Nonviolent and Violent Campaig
 ### Research design (plain language)
 
 Event study framework using Callaway and Sant'Anna (2021) methodology on panel data, using a "once-treated-always-treated" specification to avoid violations of the Stable Unit Treatment Value Assumption (SUTVA). Includes parallel trends validation and Goodman-Bacon decomposition to confirm treatment effect homogeneity. Compares pre- and post-campaign institutional trajectories across countries.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/gqvbgmgf2midszre44cyf/The-Invisible-Hand-Meets-the-Raised-Fist.pdf?rlkey=fg7jdpiv4w9xlw5tgoyl66j4s&st=0bttotm2&dl=0)
 
 ## Why it matters
 

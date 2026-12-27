@@ -7,15 +7,10 @@ tags:
   - international-development
   - energy
   - nepal
-publication_id: shakya-2018-electricity-consumption-nepal
 status: verified
 ---
 
 # Electricity consumption and economic growth in Nepal
-
-Explainer of Shakya et al. (2018), *International Journal of Global Energy Issues*. Not the journal article.
-
-**Citation**: Shakya, S., Nepal, R., & Sharma, K. (2018). Electricity consumption and economic growth: empirical evidence from a resource-rich landlocked economy. *International Journal of Global Energy Issues*, 41(5-6):226-247. [Download](https://www.inderscience.com/offers.php?id=97139)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Nepal economic data; time-series analysis examining relationship between electri
 ### Research design (plain language)
 
 Time-series econometric analysis examining the dynamic relationship between electricity consumption and economic growth in Nepal's specific development context.
-
-### PDF or DOI
-
-[Publisher page](https://www.inderscience.com/offers.php?id=97139)
 
 ## Why it matters
 

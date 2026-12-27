@@ -8,15 +8,10 @@ tags:
   - certificate-of-need
   - policy
   - access-to-care
-publication_id: shakya-2024-sud-certificate-of-need
 status: verified
 ---
 
 # Substance use Certificate-of-Need laws and treatment access
-
-Explainer of Shakya et al. (2024), *Southern Economic Journal*. Not the journal article.
-
-**Citation**: Shakya, S., & Bretschneider Fries, C. (2024). The effect of substance use Certificate-of-Need laws on access to substance use disorder treatment facilities. *Southern Economic Journal*. [Free PDF](https://www.dropbox.com/scl/fi/fkhpvcf0ico3xjxjcs66b/Southern-Economic-Journal-2024-Shakya-The-effect-of-substance-use-Certificate-of-Need-laws-on-access-to-substance-use.pdf?rlkey=lapu9zmq0x9gwe362ttpeailb&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Do Certificate-of-Need (CON) laws, which require healthcare providers to prove r
 ### Research design (plain language)
 
 Spatial accessibility index based on driving distance and duration to nearest treatment facilities, accounting for travel impedance and facility capacity. Border comparison framework similar to difference-in-differences but replacing time dimension with border identifier, comparing border counties in CON states versus border counties in non-CON states to control for unobservable state-level factors. Applied inverse hyperbolic sine transformation to facilitate interpretation as percentage changes.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/fkhpvcf0ico3xjxjcs66b/Southern-Economic-Journal-2024-Shakya-The-effect-of-substance-use-Certificate-of-Need-laws-on-access-to-substance-use.pdf?rlkey=lapu9zmq0x9gwe362ttpeailb&dl=0)
 
 ## Why it matters
 

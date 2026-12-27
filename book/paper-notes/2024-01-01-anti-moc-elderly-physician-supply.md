@@ -8,15 +8,10 @@ tags:
   - physician
   - workforce
   - regulation
-publication_id: shakya-2024-anti-moc-elderly-physician
 status: verified
 ---
 
 # Anti-maintenance of certification and elderly physician supply
-
-Explainer of Shakya et al. (2024), *Economics Letters*. Not the journal article.
-
-**Citation**: Shakya, S., Nepal, T., Mathew, M., & Timmons, E. (2024). Anti-maintenance of certification and elderly physician supply. *Economics Letters*. [Free PDF](https://www.dropbox.com/scl/fi/fqb0916bkwk97m4we1riz/Anti-maintenance-of-certification-and-elderly-physician-supply.pdf?rlkey=2qqz14u2x47qfjy7ravd7d0o7&st=r1x2agmo&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ State Physician Workforce Data Report, biennial intervals, covering all 50 state
 ### Research design (plain language)
 
 The paper uses a generalized difference-in-differences design with state and year fixed effects to estimate the impact of anti-MOC laws on the share of older physicians. Event study methods test for parallel pre-trends and estimate dynamic treatment effects. Regressions are weighted by the number of older physicians per state-year to account for state size variation. The identification strategy compares older physician shares before and after anti-MOC adoption, controlling for common temporal trends and permanent state-level differences.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/fqb0916bkwk97m4we1riz/Anti-maintenance-of-certification-and-elderly-physician-supply.pdf?rlkey=2qqz14u2x47qfjy7ravd7d0o7&st=r1x2agmo&dl=0)
 
 ## Why it matters
 

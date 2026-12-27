@@ -8,15 +8,10 @@ tags:
   - public-goods
   - policy
   - crime
-publication_id: neto-2023-public-libraries-crime
 status: verified
 ---
 
 # Do public libraries help mitigate crime
-
-Explainer of Neto et al. (2023), *The Journal of Cultural Economics*. Not the journal article.
-
-**Citation**: Neto, A., Nowicki, J., & Shakya, S. (2023). Do public libraries help mitigate crime? Evidence from Kansas City, MO. *The Journal of Cultural Economics*. [Free PDF](https://www.dropbox.com/scl/fi/17fe6rp5xi12xcgkkq34i/Do-Public-Libraries.pdf?rlkey=kg5bzwtp370i2n77gcdhrxorq&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Kansas City, Missouri, from 2009 to 2017. Outcome data come from the Kansas City
 ### Research design (plain language)
 
 The paper uses a difference-in-differences strategy comparing crime in areas near the new library (treated areas at varying distances) with crime in comparison areas before and after the library opening. The analysis examines whether crime changes at different radii from the library location. Robustness is tested through a placebo distribution: 1,000 iterations of randomly permuting library locations to generate a null distribution of expected crime changes under no true effect.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/17fe6rp5xi12xcgkkq34i/Do-Public-Libraries.pdf?rlkey=kg5bzwtp370i2n77gcdhrxorq&dl=0)
 
 ## Why it matters
 

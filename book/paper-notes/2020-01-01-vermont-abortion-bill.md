@@ -7,15 +7,10 @@ tags:
   - policy
   - political-economy
   - healthcare
-publication_id: shakya-2020-vermont-abortion-bill
 status: verified
 ---
 
 # Political economy of Vermont's abortion bill
-
-Explainer of Shakya et al. (2020), *Applied Economics Letters*. Not the journal article.
-
-**Citation**: Shakya, S., Erfanian, E., & Scarcioffolo, A. (2020). The political economy of Vermont's abortion bill. *Applied Economics Letters*. [Download](https://www.tandfonline.com/doi/abs/10.1080/13504851.2020.1854663)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Vermont state legislative process and policy analysis around abortion bill; appl
 ### Research design (plain language)
 
 Political-economy analysis examining legislative context, positions of those involved, and economic interests affecting abortion policy development in Vermont.
-
-### PDF or DOI
-
-[Publisher page](https://www.tandfonline.com/doi/abs/10.1080/13504851.2020.1854663)
 
 ## Why it matters
 

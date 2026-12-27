@@ -6,17 +6,10 @@ description: Experimental evaluation finds that carefully designed AI tutoring i
 tags:
   - education
   - generative-ai
-publication_id: babaei-shakya-2026-genai-study-groups
 status: verified
 ---
 
 # AI-enhanced study groups and learning outcomes
-
-Explainer of Babaei-Balderlou et al. (2026), *The Journal of Economic Education*. Not the journal article.
-
-**Citation**: Babaei-Balderlou, S. and Shakya, S. (2026). The Invisible Hand of Gen-AI: Can AI-Enhanced Study Groups Improve Learning Outcomes? *The Journal of Economic Education*. *Forthcoming*. [DOI](https://doi.org/10.1080/00220485.2026.2695361)
-
-Related popular writing: [The Conversation](https://theconversation.com/we-designed-an-ai-tutor-that-helps-college-students-reason-rather-than-give-them-answers-276584).
 
 ## Facts
 
@@ -39,10 +32,6 @@ College student learning results with AI-enhanced versus traditional study group
 ### Research design (plain language)
 
 Experimental comparison of student learning with AI-enhanced study groups versus traditional peer study, measuring both problem-solving ability and conceptual understanding.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1080/00220485.2026.2695361)
 
 ## Why it matters
 

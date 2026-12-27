@@ -7,15 +7,10 @@ tags:
   - energy
   - crime
   - regional-analysis
-publication_id: shakya-2021-fracking-boom-rural-crime
 status: verified
 ---
 
 # The fracking boom and crime rates in rural American states
-
-Explainer of Shakya et al. (2021), *The Extractive Industries and Society*. Not the journal article.
-
-**Citation**: Shakya, S., & Sohag, K. (2021). The fracking boom and crime rates in the rural American states: Some critical insights. *The Extractive Industries and Society*. [Free PDF](https://www.dropbox.com/scl/fi/sa9pq8amlw5hzhizqrt44/The-fracking-boom-and-crime-rates-in-rural-American-states-Some-critical-insights.pdf?rlkey=lo4r0ed4d3bo2gte4gctizy7d&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Treatment states: Arkansas, North Dakota, and West Virginia (50-60% rural popula
 ### Research design (plain language)
 
 Generalized Synthetic Control (GSC) approach with post-double-selection LASSO (PDSL) for high-dimensional covariate selection. Difference-in-differences estimation with parallel trends confirmed in pre-treatment period. Robustness checks include lagged models, contemporaneous models, and polynomial interaction specifications. Falsification tests confirm effect is specific to rural states.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/sa9pq8amlw5hzhizqrt44/The-fracking-boom-and-crime-rates-in-rural-American-states-Some-critical-insights.pdf?rlkey=lo4r0ed4d3bo2gte4gctizy7d&dl=0)
 
 ## Why it matters
 

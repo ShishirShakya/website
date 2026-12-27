@@ -7,17 +7,10 @@ tags:
   - substance-use
   - opioids
   - policy
-publication_id: shakya-2023-pdmp-opioid-prescribing
 status: verified
 ---
 
 # Prescription drug monitoring programs and opioid prescribing
-
-Explainer of Shakya et al. (2023), *Contemporary Economic Policy*. Not the journal article.
-
-**Citation**: Shakya, S., & Ruseski, J. (2023). The effect of prescription drug monitoring programs on county-level opioid prescribing practices and spillovers. *Contemporary Economic Policy*, *41*(3), 435-454. [DOI](https://doi.org/10.1111/coep.12607). [Free PDF](https://www.dropbox.com/scl/fi/uwjo6pk4fvri714j9vgzc/Contemporary-Economic-Policy-2023-Shakya-The-effect-of-Prescription-Drug-Monitoring-Programs-on-county-level-opioid.pdf?rlkey=het575mm5mdsgi53gyljbjzok&dl=0)
-
-Facts below were checked against the published CEP manuscript in the Overleaf project `PDMP-County` (`BodyPage-CEP.tex`) and the journal abstract.
 
 ## Facts
 
@@ -40,10 +33,6 @@ US counties, 2010-2017 (25,120 county-year observations). The outcome is CDC est
 ### Research design (plain language)
 
 The paper uses staggered adoption of must-access mandates in a difference-in-differences design with county and year fixed effects. To reduce the worry that high-prescribing states are the ones that adopt mandates, it then compares counties on either side of a state border: must-access interior counties, must-access border counties, neighboring voluntary-access border counties, and other counties. Standard errors are clustered at the state and year level. Checks include other opioid-related state laws and Medicaid expansion, a double-selection LASSO for county covariates, a Goodman-Bacon decomposition of staggered timing, event studies (two-way fixed effects and Sun and Abraham 2021), and a placebo that randomizes must-access dates 1,000 times.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1111/coep.12607) · [Free PDF](https://www.dropbox.com/scl/fi/uwjo6pk4fvri714j9vgzc/Contemporary-Economic-Policy-2023-Shakya-The-effect-of-Prescription-Drug-Monitoring-Programs-on-county-level-opioid.pdf?rlkey=het575mm5mdsgi53gyljbjzok&dl=0)
 
 ## Figures
 

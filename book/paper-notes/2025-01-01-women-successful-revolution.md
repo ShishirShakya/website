@@ -8,15 +8,10 @@ tags:
   - political-economy
   - gender
   - collective-action
-publication_id: ammons-2025-women-successful-revolution
 status: verified
 ---
 
 # What do women gain from successful revolutions
-
-Explainer of Ammons et al. (2025), *Journal of Institutional Economics*. Not the journal article.
-
-**Citation**: Ammons, J., Shakya, S., & Callais, J. T. (2025). What do women get from a successful revolution? *Journal of Institutional Economics*. [Free PDF](https://www.dropbox.com/scl/fi/691ysf6zimszgb1b3wscz/what-do-women-get-from-a-successful-revolution.pdf?rlkey=1yebirjrvyaq7yl2jt8mdf0ob&st=5rhg36b8&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Nonviolent and Violent Campaigns and Results (NAVCO) dataset on successful revol
 ### Research design (plain language)
 
 Fixed-effect difference-in-differences and Callaway Sant'Anna (2021) methodology applied to staggered treatment adoption in heterogeneous settings. Event study analyses examining effects over time post-revolution. Separate analyses for violent and nonviolent revolutions with explicit regime change intentions as the treatment variable.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/691ysf6zimszgb1b3wscz/what-do-women-get-from-a-successful-revolution.pdf?rlkey=1yebirjrvyaq7yl2jt8mdf0ob&st=5rhg36b8&dl=0)
 
 ## Why it matters
 

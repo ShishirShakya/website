@@ -7,15 +7,10 @@ tags:
   - policy
   - political-economy
   - energy
-publication_id: hall-2020-vermont-anti-fracking
 status: verified
 ---
 
 # Political economy of Vermont's anti-fracking movement
-
-Explainer of Hall et al. (2020), *Journal of Public Finance and Public Choice*. Not the journal article.
-
-**Citation**: Hall, J. C., Scarcioffolo, A. R., & Shakya, S. (2020). The political economy of Vermont's anti-fracking movement. *Journal of Public Finance and Public Choice*. [Free PDF](https://www.dropbox.com/scl/fi/xoxrp260dapkl450x60an/The-Political-Economy-of-Vermont-s-Anti-fracking.pdf?rlkey=vpf8i84sj0s3y4a66d3qsa8lb&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Vermont General Assembly voting on H.464/Act 152; 167 legislators (150 House, 30
 ### Research design (plain language)
 
 Double-selection post-LASSO methodology to handle high-dimensional confounders (3,320+ variables including interaction terms). Examined both legislator mechanism effects and median voter mechanism effects separately. Limited probability model with heteroscedasticity-strong standard errors.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/xoxrp260dapkl450x60an/The-Political-Economy-of-Vermont-s-Anti-fracking.pdf?rlkey=vpf8i84sj0s3y4a66d3qsa8lb&dl=0)
 
 ## Why it matters
 

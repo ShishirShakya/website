@@ -1,0 +1,16 @@
+---
+import Links from './Links.astro';
+import { authorsHtml, statusLabel } from '../lib/content.mjs';
+const { pub, anchor = false } = Astro.props;
+const href = pub.doi ? `https://doi.org/${pub.doi}` : pub.pdf ?? pub.preprint ?? pub.project ?? pub.free_pdf;
+const status = statusLabel[pub.status];
+---
+<li class="pub" id={anchor ? pub.id : undefined} data-topics={pub.topics?.join(' ')}>
+  <p class="pub-title">{href ? <a href={href}>{pub.title}</a> : pub.title}{pub.award && <span class="badge">{pub.award}</span>}</p>
+  <p class="pub-meta">
+    <span set:html={authorsHtml(pub.authors)} />
+    <br />
+    {status && <>{status}, </>}<em>{pub.venue}</em>{pub.details && <>, {pub.details}</>}{pub.year && <>, {pub.year}</>}
+  </p>
+  <Links pub={pub} />
+</li>

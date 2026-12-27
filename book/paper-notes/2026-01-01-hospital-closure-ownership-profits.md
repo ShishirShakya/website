@@ -7,15 +7,10 @@ tags:
   - healthcare
   - institutional
   - economics
-publication_id: kanimian-2026-hospital-closure-ownership
 status: verified
 ---
 
 # Hospital ownership and profits when a neighbor closes
-
-Explainer of Kanimian et al. (2026), *Eastern Economic Journal*. Not the journal article.
-
-**Citation**: Kanimian, S. & Shakya, S. (2026). When a Neighbor Closes: Ownership and Hospital Profits. *Eastern Economic Journal*. [DOI](https://doi.org/10.1057/s41302-026-00335-x). [Free PDF](https://www.dropbox.com/scl/fi/izdybn3pgfkd99rbhtvgk/Kanimian_et_al-2026-Eastern_Economic_Journal.pdf?rlkey=ygyw1k05nr4mvn3n068riofai&st=dcq24u4y&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Short-term hospitals (average patient stay less than 30 days) from 2011-2022. Da
 ### Research design (plain language)
 
 Difference-in-differences design using hospital and year fixed effects to compare changes in Charge-to-cost and Net-profit-margin for hospitals before and after a neighboring closure. The primary outcome is the average effect across all post-closure years. An event study using Callaway and Sant'Anna methods examines dynamic effects year-by-year and tests for pre-closure trends. Standard errors are clustered at the hospital level.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1057/s41302-026-00335-x) · [Free PDF](https://www.dropbox.com/scl/fi/izdybn3pgfkd99rbhtvgk/Kanimian_et_al-2026-Eastern_Economic_Journal.pdf?rlkey=ygyw1k05nr4mvn3n068riofai&st=dcq24u4y&dl=0)
 
 ## Why it matters
 

@@ -7,17 +7,10 @@ tags:
   - healthcare
   - rural-health
   - north-carolina
-publication_id: sugg-2025-maternity-care-deserts-nc
 status: verified
 ---
 
 # Maternity care deserts in North Carolina
-
-Explainer of Sugg et al. (2025), *The Journal of Rural Health*. Not the journal article.
-
-**Citation**: Sugg, M., Shakya, S., Ulrich, S., Tyson, J. S., & Runkle, J. (2025). Mapping maternity care deserts: Driving distance and health outcomes in North Carolina. *The Journal of Rural Health*, 41, e70020. https://doi.org/10.1111/jrh.70020 [Free PDF](https://www.dropbox.com/scl/fi/6vupzn4iwu2jzzl4gnhtc/The-Journal-of-Rural-Health-2025-Sugg-Mapping-maternity-care-deserts-Driving-distance-and-health-outcomes-in-North.pdf?rlkey=zia9y7p4vinyz5uc72q0lzuct&st=g5om58hn&dl=0)
-
-**Award**: NRHA Article of the Year, 2026
 
 ## Facts
 
@@ -44,10 +37,6 @@ Access to maternity care is declining across the U.S. despite rising maternal de
 ### Research design (plain language)
 
 Retrospective secondary data analysis using geographic information systems (GIS). Researchers geocoded OB/GYN provider locations and calculated driving distance (miles) and driving time (minutes) from population-weighted residential zip codes to nearest obstetric providers. They then employed generalized linear mixed models to examine associations between accessibility measures and five maternal/infant health results, adjusting for individual factors (age, race/ethnicity, insurance type) and community-level factors (rural-urban classification, income segregation, racial segregation using the Index of Concentration at the Extremes). Geographic clustering was accounted for using random intercepts by residential ZCTA.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1111/jrh.70020) · [Free PDF](https://www.dropbox.com/scl/fi/6vupzn4iwu2jzzl4gnhtc/The-Journal-of-Rural-Health-2025-Sugg-Mapping-maternity-care-deserts-Driving-distance-and-health-outcomes-in-North.pdf?rlkey=zia9y7p4vinyz5uc72q0lzuct&st=g5om58hn&dl=0)
 
 ## Why it matters
 

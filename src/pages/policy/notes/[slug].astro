@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Links from '../../../components/Links.astro';
+import { notes, authorsHtml, topics, statusLabel } from '../../../lib/content.mjs';
+
+export function getStaticPaths() {
+  return notes.map((note) => ({ params: { slug: note.slug }, props: { note } }));
+}
+const { note } = Astro.props;
+const p = note.publication;
+const topic = topics.find((t) => t.id === p.topics[0]);
+---
+<Base title={`${note.title} (Paper note)`} description={note.description}>
+  <article>
+    <p class="kicker"><a href="/policy/#paper-notes">Paper note</a></p>
+    <h1>{note.title}</h1>
+    <div class="citation">
+      <p class="small muted">This is a plain-language explainer of the publication below. It is not the journal article.</p>
+      <p><span set:html={authorsHtml(p.authors)} /> ({p.year}). {p.title}{/[.?!]$/.test(p.title) ? '' : '.'} <em>{p.venue}</em>{p.details && <>, {p.details}</>}.{statusLabel[p.status] && <> {statusLabel[p.status]}.</>}</p>
+      {p.award && <p class="small ui"><strong>{p.award}</strong></p>}
+      <Links pub={p} note={false} />
+    </div>
+    <div class="prose note" set:html={note.html} />
+    <p class="ui" style="margin-top:2.5rem"><a href={`/research/?topic=${topic.id}#publications`}>More research: {topic.label}</a></p>
+  </article>
+</Base>

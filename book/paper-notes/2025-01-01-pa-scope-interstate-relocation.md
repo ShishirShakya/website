@@ -8,15 +8,10 @@ tags:
   - healthcare
   - labor
   - workforce
-publication_id: nepal-2025-pa-scope-interstate
 status: verified
 ---
 
 # Scope-of-practice regulations and PA inter-state relocation
-
-Explainer of Nepal et al. (2025), *Journal of Labor Research*. Not the journal article.
-
-**Citation**: Nepal, T., & Shakya, S. (2025). Scope-of-Practice Regulations and Physician Assistant Inter-State Practice Relocation. *Journal of Labor Research*. [Free PDF](https://www.dropbox.com/scl/fi/tqgnrk9fxrvznrlokdhmk/Shakya-Scope-of-Practice-Regulations-and-Physician-Assistant-Inter-State-Practice-Relocation.pdf?rlkey=usoy1gpnm952ocwktug0tcoac&st=ahe0oxz0&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ National Plan and Provider Enumeration System (NPPES) database, 2016-2023, cover
 ### Research design (plain language)
 
 Linear probability model applied to panel data tracking physician assistant practice locations from 2016-2023. Difference-in-differences framework exploits staggered adoption of optimal scope-of-practice laws across states. Group differences analysis separately examines rural and non-rural responses. Robustness checks include relaxing the optimal scope-of-practice definition and randomized inference tests to confirm statistical significance.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/tqgnrk9fxrvznrlokdhmk/Shakya-Scope-of-Practice-Regulations-and-Physician-Assistant-Inter-State-Practice-Relocation.pdf?rlkey=usoy1gpnm952ocwktug0tcoac&st=ahe0oxz0&dl=0)
 
 ## Why it matters
 

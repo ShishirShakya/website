@@ -6,13 +6,13 @@ alwaysApply: true
 # Change discipline
 
 - Change only what the user asked for. Do not refactor, reformat, or "clean up" unrelated files.
-- Match existing style in neighboring lines (Markdown headings, list style, `myst.yml` indentation).
+- Match existing style in neighboring lines (Markdown headings, list style, YAML indentation).
 - If a change would leave dead code, imports, or config entries **only because of your edit**, remove those orphans.
 - Prefer edits that are easy to review: small diffs, one clear intent per change.
 
 **Verify when relevant (run from repo root):**
 
-- `python scripts/generate_publications_md.py --check` after any change to `book/cv/publications.md` or the generator
-- `myst build --html` after changes to `myst.yml` or site Markdown
+- `npm run check:crossref` after any change to `data/publications.yml`
+- `npm run build && npm run check:site` after changes to site content or pages
 
 If something is ambiguous, state assumptions or ask; do not guess and ship.

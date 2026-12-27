@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+
+const software = (s) => s.split('\n').filter((l) => !l.startsWith('- **MyMeritGuide**')).join('\n');
+const expertise = (s) => s.split('\n').filter((l) => !l.startsWith('- Ed-tech')).join('\n');
+---
+<Base title="AI and Tools" description="MyMeritGuide and the AI and research software Shishir Shakya builds for teaching and research.">
+  <h1>AI and Tools</h1>
+  <p class="lede">I build AI systems and research software for teaching, evidence synthesis, and policy research.</p>
+
+  <h2 id="mymeritguide">MyMeritGuide</h2>
+  <div class="prose">
+    <p>MyMeritGuide is an AI-assisted platform for scalable online oral exams and learning validation, designed with student privacy and instructor control in mind, including FERPA-aware practices. It is free for teachers.</p>
+    <p>I am the Founding Engineer. The platform runs on AWS with a React and TypeScript front end, a containerized API on ECS Fargate, PostgreSQL on RDS, S3, and CloudFront. Appalachian State University's Intellectual Property Council recognized the disclosure, <em>AI-Powered Assessment Platform for Universities</em>, as an invention in June 2026.</p>
+    <p><a class="button" href="https://mymeritguide.com/">Open MyMeritGuide</a></p>
+  </div>
+  <h3>Tutorials</h3>
+  <ul class="prose">
+    <li><a href="https://www.youtube.com/watch?v=q2dXo21SNJQ">Scalable online oral examination</a></li>
+    <li><a href="https://youtu.be/yQaakZF8AOg">How to register as a professor</a></li>
+    <li><a href="https://youtu.be/1D7iF68iBkc">How to create a course</a></li>
+    <li><a href="https://youtu.be/ereo-7-_QGU">How to create an oral assignment</a></li>
+  </ul>
+
+  <h2 id="immigration-narratives">US Immigration Narratives</h2>
+  <div class="prose">
+    <p>A publicly accessible wiki and citation-grounded chat over more than 200 peer-reviewed papers on US immigrant integration. It gathers findings on demand and collects research questions from the public, showing how differently immigrants' paths into American civic life unfold.</p>
+    <p><a class="button" href="https://shishirshakya-us-immigration-wiki-llm.hf.space">Open the app</a></p>
+    <p class="small muted">Generative interfaces can hallucinate or oversimplify. Use this for exploration and teaching, and check important claims against authoritative sources.</p>
+  </div>
+
+  <h2 id="research-software">Research software</h2>
+  <p class="prose muted">Pipelines and tools I use in research. They do not have public links.</p>
+  <Section name="research-software-and-web-platforms" filter={software} />
+
+  <h2 id="clinical-ai">AI for clinical care</h2>
+  <div class="prose">
+    <p>I mentor fellows in the NIH-funded AIM-AHEAD Bridge2AI AI-READI Program and the Clinicians Leading Ingenuity in AI Quality (CLINAQ) Fellowship. I was a Research Fellow in the AIM-AHEAD Bridge2AI for Clinical Care Training Program in 2025.</p>
+  </div>
+
+  <h2 id="expertise">Technical expertise</h2>
+  <Section name="technical-expertise" filter={expertise} />
+</Base>

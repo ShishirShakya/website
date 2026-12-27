@@ -1,0 +1,99 @@
+---
+import '../styles/global.css';
+import fonts from '../styles/fonts.css?raw';
+import { site } from '../lib/content.mjs';
+
+const { title, description = site.description, noindex = false, jsonld } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name}, ${site.role}`;
+const pathname = Astro.url.pathname;
+const canonical = new URL(pathname, site.url).href;
+const image = new URL('/files/headshot.webp', site.url).href;
+const nav = [
+  ['/', 'Home'],
+  ['/research/', 'Research'],
+  ['/policy/', 'Policy'],
+  ['/teaching/', 'Teaching'],
+  ['/tools/', 'AI and Tools'],
+  ['/writing/', 'Writing'],
+  ['/cv/', 'CV'],
+];
+const current = (href) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preload" href="/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <style is:inline set:html={fonts}></style>
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.classList.add('dark');
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">{site.name}</a>
+        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            {nav.map(([href, label]) => <li><a href={href} aria-current={current(href) ? 'page' : undefined}>{label}</a></li>)}
+          </ul>
+        </nav>
+        <button class="icon-btn theme-btn" type="button" aria-pressed="false">Dark mode</button>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{site.name}, {site.role}, {site.affiliation}</p>
+        <ul class="links">
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          <li><a href={site.cv}>CV (PDF)</a></li>
+          <li><a href={site.scholar}>Google Scholar</a></li>
+          <li><a href={site.orcid}>ORCID</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script is:inline>
+      (function () {
+        var menu = document.querySelector('.menu-btn');
+        var nav = document.getElementById('site-nav');
+        menu.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          menu.setAttribute('aria-expanded', String(open));
+        });
+        var root = document.documentElement;
+        var theme = document.querySelector('.theme-btn');
+        theme.setAttribute('aria-pressed', String(root.classList.contains('dark')));
+        theme.addEventListener('click', function () {
+          var dark = root.classList.toggle('dark');
+          theme.setAttribute('aria-pressed', String(dark));
+          try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+        });
+      })();
+    </script>
+  </body>
+</html>

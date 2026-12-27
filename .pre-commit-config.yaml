@@ -7,7 +7,6 @@ repos:
       - id: end-of-file-fixer
         types: [python]
       - id: trailing-whitespace
-      - id: requirements-txt-fixer
       - id: check-added-large-files
         args: ["--maxkb=25000"]
 
@@ -22,7 +21,7 @@ repos:
       - id: codespell
         args:
           [
-            "--skip=*.csv,*.geojson,*.json,*.yml,*.js,*.html,*cff,*.pdf",
+            "--skip=package-lock.json,*.csv,*.geojson,*.json,*.yml,*.js,*.html,*cff,*.pdf",
           ]
 
   - repo: https://github.com/kynan/nbstripout

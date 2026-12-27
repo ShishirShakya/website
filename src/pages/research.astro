@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Pub from '../components/Pub.astro';
+import Section from '../components/Section.astro';
+import { publications, workingPapers, topics, fundedOnly } from '../lib/content.mjs';
+
+const rr = workingPapers.filter((p) => p.status === 'revise-and-resubmit');
+const ur = workingPapers.filter((p) => p.status === 'under-review');
+const chapters = (s) => s.split('## Books under development')[0];
+---
+<Base title="Research" description="Working papers and publications by Shishir Shakya on healthcare regulation, substance use policy, institutions, and education.">
+  <h1>Research</h1>
+  <p class="lede">I study how regulation and market structure shape healthcare labor markets, licensing and scope of practice, substance use policy, and patient outcomes. My work also covers political institutions and economics education.</p>
+  <ul class="jump">
+    <li><a href="#working-papers">Working papers</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#book-chapters">Book chapters</a></li>
+    <li><a href="#funding">Funding</a></li>
+  </ul>
+
+  <h2 id="working-papers">Working papers</h2>
+  <h3>Revise and resubmit</h3>
+  <ul class="pub-list">{rr.map((p) => <Pub pub={p} />)}</ul>
+  <h3>Under review</h3>
+  <ul class="pub-list">{ur.map((p) => <Pub pub={p} />)}</ul>
+
+  <h2 id="publications">Publications</h2>
+  <div class="filters" role="group" aria-label="Filter publications by topic" hidden>
+    <button type="button" data-topic="all" aria-pressed="true">All</button>
+    {topics.map((t) => <button type="button" data-topic={t.id} aria-pressed="false">{t.label}</button>)}
+  </div>
+  <p class="muted small ui" id="pub-count" aria-live="polite">{publications.length} publications</p>
+  <ul class="pub-list" id="pub-list">{publications.map((p) => <Pub pub={p} anchor />)}</ul>
+
+  <h2 id="book-chapters">Book chapters</h2>
+  <Section name="book-chapters" filter={chapters} />
+
+  <h2 id="funding">Funding</h2>
+  <h3>External funding</h3>
+  <Section name="external-funding" filter={fundedOnly} />
+  <h3>Internal grants</h3>
+  <Section name="internal-grants" />
+
+  <script is:inline>
+    (function () {
+      var bar = document.querySelector('.filters');
+      var buttons = bar.querySelectorAll('button');
+      var items = document.querySelectorAll('#pub-list .pub');
+      var count = document.getElementById('pub-count');
+      function apply(topic) {
+        var known = Array.prototype.some.call(buttons, function (b) { return b.dataset.topic === topic; });
+        if (!known) topic = 'all';
+        var n = 0;
+        items.forEach(function (li) {
+          var show = topic === 'all' || li.dataset.topics.split(' ').indexOf(topic) > -1;
+          li.hidden = !show;
+          if (show) n++;
+        });
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === topic)); });
+        count.textContent = n + (n === 1 ? ' publication' : ' publications');
+        return topic;
+      }
+      bar.hidden = false;
+      apply(new URLSearchParams(location.search).get('topic') || 'all');
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        var topic = apply(b.dataset.topic);
+        var url = new URL(location.href);
+        if (topic === 'all') url.searchParams.delete('topic'); else url.searchParams.set('topic', topic);
+        history.replaceState(null, '', url);
+      });
+    })();
+  </script>
+</Base>

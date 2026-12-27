@@ -7,15 +7,10 @@ tags:
   - substance-use
   - opioids
   - spillovers
-publication_id: hodges-2025-prescription-opioid-spillovers
 status: verified
 ---
 
 # Prescription opioid spillovers from retail pharmacies
-
-Explainer of Hodges et al. (2025), *Journal of Substance Use and Addiction Treatment*. Not the journal article.
-
-**Citation**: Hodges, C. & Shakya, S. (2025). Prescription opioid spillovers: Retail pharmacy-level analysis. *Journal of Substance Use and Addiction Treatment*, 175, 209725. [DOI](https://doi.org/10.1016/j.josat.2025.209725). [Free PDF](https://www.dropbox.com/scl/fi/sto4f3852u4mbzur56ih1/Prescription-opioid-spillovers_-Retail-pharmacy-level-analysis.pdf?rlkey=mb52o2583pgs17660hkd7d5ke&st=afw12tku&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Monthly pharmacy-level opioid sales from 2006-2014 covering 41,467 unique retail
 ### Research design (plain language)
 
 Generalized difference-in-differences design with pharmacy and time fixed effects comparing opioid sales in must-access versus voluntary PDMP states before and after policy implementation. Geographic spillover analysis examines whether must-access pharmacies within various distances (10-35 miles) of voluntary PDMP state pharmacies show different effects than interior must-access pharmacies. Event study framework examines dynamics before and after implementation. Analysis uses both unbalanced and balanced panel specifications, with conservative specification assigning zero sales to pharmacies with no recorded transactions.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1016/j.josat.2025.209725) · [Free PDF](https://www.dropbox.com/scl/fi/sto4f3852u4mbzur56ih1/Prescription-opioid-spillovers_-Retail-pharmacy-level-analysis.pdf?rlkey=mb52o2583pgs17660hkd7d5ke&st=afw12tku&dl=0)
 
 ## Why it matters
 

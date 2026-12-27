@@ -7,15 +7,10 @@ tags:
   - research-methods
   - reproducibility
   - science-policy
-publication_id: miske-2026-score-reproducibility
 status: verified
 ---
 
 # Investigating reproducibility in the social and behavioral sciences
-
-Explainer of Miske et al. (2026), *Nature*. Not the journal article.
-
-**Citation**: Miske, O., ..., Shakya, S., ... et al. (2026). Investigating the reproducibility of the social and behavioural sciences. *Nature*. [DOI](https://doi.org/10.1038/s41586-026-10203-5). [PDF](https://repository.essex.ac.uk/42891/1/SCOREreproducibility.fullmanuscript.pdf)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Reproducibility project examining code and data availability for published studi
 ### Research design (plain language)
 
 Systematic audit of published papers assessing whether researchers can reproduce original analyses using available code, data, and documentation.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1038/s41586-026-10203-5) · [PDF](https://repository.essex.ac.uk/42891/1/SCOREreproducibility.fullmanuscript.pdf)
 
 ## Why it matters
 

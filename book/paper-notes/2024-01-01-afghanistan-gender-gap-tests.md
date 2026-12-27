@@ -7,15 +7,10 @@ tags:
   - education
   - gender
   - testing
-publication_id: shah-mobariz-2024-afghanistan-gender-gap
 status: verified
 ---
 
 # Cultural influences on gender gap in test scores in Afghanistan
-
-Explainer of Shah Mobariz et al. (2024), *Applied Economics Letters*. Not the journal article.
-
-**Citation**: Shah Mobariz, A., & Shakya, S. (2024). Cultural influences on gender gap in test scores: Findings from Afghanistan's university entrance examination. *Applied Economics Letters*. [Download](https://www.tandfonline.com/doi/pdf/10.1080/13504851.2024.2332523)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Afghanistan's university entrance examination data; analysis of gender gaps in t
 ### Research design (plain language)
 
 Econometric analysis examining how cultural factors moderate or explain gender gaps in university entrance exam performance in Afghanistan.
-
-### PDF or DOI
-
-[Publisher page](https://www.tandfonline.com/doi/pdf/10.1080/13504851.2024.2332523)
 
 ## Why it matters
 

@@ -7,15 +7,10 @@ tags:
   - labor
   - regional-economics
   - spillovers
-publication_id: shakya-2022-productivity-spillovers-compensation
 status: verified
 ---
 
 # Productivity spillovers and the productivity-compensation gap
-
-Explainer of Shakya et al. (2022), *Spatial Economic Analysis*. Not the journal article.
-
-**Citation**: Shakya, S., & Plemmons, A. (2022). Productivity spillovers and the productivity-compensation gap. *Spatial Economic Analysis*. [Free PDF](https://www.dropbox.com/scl/fi/0hspku758et24sw781ara/Shakya-Plemmons-SEA-2022.pdf?rlkey=y5ndrb1jilznbzzwfyxkmkdwa&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ IO-Snap state-level industry data on employment, compensation, and gross industr
 ### Research design (plain language)
 
 Spatial econometrics using Spatially Lagged X (SLX) models examining two dimensions of spillovers: spatial (contiguous states) and trade-network (trading states). Compares baseline models to spatially-adjusted specifications. Instrumental variables approach addresses endogeneity concerns. Log-log regression specifications allow comparison of productivity-compensation linkages across industries.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/0hspku758et24sw781ara/Shakya-Plemmons-SEA-2022.pdf?rlkey=y5ndrb1jilznbzzwfyxkmkdwa&dl=0)
 
 ## Why it matters
 

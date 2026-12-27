@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import { notes, noteFor, noteUrl, topics, site } from '../lib/content.mjs';
+
+const groups = [
+  { title: 'Scope of practice and licensing', ids: ['np-sop-opioid-prescribing', 'aprn-fpa-border', 'pharmacist-idaho', 'pa-scope-interstate-relocation', 'anti-moc-elderly-physician-supply'] },
+  { title: 'Certificate-of-Need and opioid policy', ids: ['sud-certificate-of-need', 'pdmp-opioid-prescribing', 'must-access-pdmp-retail-opioids', 'prescription-opioid-spillovers'] },
+  { title: 'Mental health, maternal, and rural care', ids: ['mental-health-suicide-jpam', 'maternity-care-deserts-nc'] },
+  { title: 'Hospitals and healthcare markets', ids: ['hospital-ownership-charge-cost', 'hospital-closure-ownership-profits'] },
+];
+---
+<Base title="Policy" description="Policy briefs, op-eds, media coverage, and plain-language findings from Shishir Shakya's research.">
+  <h1>Policy</h1>
+  <p class="lede">Findings from my research for policymakers, journalists, and general readers. For questions, email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  <ul class="jump">
+    <li><a href="#findings">Findings by topic</a></li>
+    <li><a href="#policy-briefs">Policy briefs</a></li>
+    <li><a href="#op-eds">Op-eds</a></li>
+    <li><a href="#media">Media coverage</a></li>
+    <li><a href="#paper-notes">All Paper notes</a></li>
+  </ul>
+
+  <h2 id="findings">Findings by topic</h2>
+  {groups.map((g) => (
+    <section>
+      <h3>{g.title}</h3>
+      <ul class="plain-list">
+        {g.ids.map((id) => {
+          const n = noteFor(id);
+          return <li><a href={noteUrl(n.slug)}>{n.title}</a><p class="muted">{n.finding.split(/(?<=[a-z0-9)%])\.\s/)[0].replace(/\.?$/, '.')}</p></li>;
+        })}
+      </ul>
+    </section>
+  ))}
+
+  <h2 id="policy-briefs">Policy briefs</h2>
+  <Section name="policy-briefs" />
+
+  <h2 id="op-eds">Op-eds and popular writing</h2>
+  <Section name="op-eds-and-popular-writing" />
+
+  <h2 id="media">Media coverage</h2>
+  <Section name="media-coverage" />
+  <h3>Talks and interviews</h3>
+  <ul class="prose">
+    <li><a href="https://youtu.be/qmMgv7sdLA4?t=109">State-level policies and healthcare</a>, Human Progress and Flourishing Workshop, Challey Institute</li>
+    <li><a href="https://www.youtube.com/watch?v=8XUKn-raeG8">AI in the classroom</a>, Decode Econ</li>
+    <li><a href="https://www.youtube.com/watch?v=bqY-9tUCJ7o">Ignite Resilience</a>, interview with Trish Oxford</li>
+  </ul>
+
+  <h2 id="paper-notes">All Paper notes</h2>
+  <p class="prose">Each Paper note is a short explainer of one publication. It is not the journal article. The citation, DOI, and Free PDF, when available, are on each note.</p>
+  {topics.map((t) => {
+    const list = notes.filter((n) => n.publication.topics[0] === t.id);
+    return (
+      <details>
+        <summary>{t.label} ({list.length})</summary>
+        <ul class="prose">
+          {list.map((n) => <li><a href={noteUrl(n.slug)}>{n.title}</a> <span class="muted">({n.publication.venue}, {n.publication.year})</span></li>)}
+        </ul>
+      </details>
+    );
+  })}
+</Base>

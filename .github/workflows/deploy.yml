@@ -1,4 +1,4 @@
-# Pushes the MyST build to the user Pages repo so the site is served at
+# Pushes the build to the user Pages repo so the site is served at
 # https://shishirshakya.github.io/ (not /website/). Requires a repository secret
 # GH_PAGES_DEPLOY_TOKEN: a fine-grained PAT with Contents: Read and write on
 # ShishirShakya/ShishirShakya.github.io (Classic PAT: repo scope is fine).
@@ -19,47 +19,20 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      ASTRO_TELEMETRY_DISABLED: 1
     steps:
       - uses: actions/checkout@v6
 
       - uses: actions/setup-node@v6
         with:
-          node-version: 18.x
+          node-version: 22
+          check-latest: true
+          cache: npm
 
-      - name: Install MyST Markdown
-        run: npm install -g mystmd
-
-      # For apex GitHub user Pages (shishirshakya.github.io/) do not set BASE_URL; see
-      # https://mystmd.org/guide/deployment (root URL does not use a subfolder base).
-      - name: Build HTML Assets
-        run: myst build --html
-
-      # MyST writes http://localhost:3000 into robots.txt and sitemap.xml (mystmd#2695).
-      # Rewrite to the apex user Pages origin. Do not set BASE_URL.
-      - name: Rewrite MyST localhost URLs
-        run: |
-          for f in _build/html/robots.txt _build/html/sitemap.xml _build/html/sitemap_style.xsl; do
-            if [ -f "$f" ]; then
-              sed -i 's|http://localhost:3000|https://shishirshakya.github.io|g' "$f"
-            fi
-          done
-          if grep -q 'http://localhost:3000' _build/html/robots.txt _build/html/sitemap.xml; then
-            echo "localhost URLs remain in sitemap or robots.txt"
-            exit 1
-          fi
-
-      # Direct download URLs (not in TOC), e.g. /files/MessyData.xlsx
-      # Self-hosted fonts referenced from custom.css at /fonts/...
-      # Joined Grain of Salt Readings at /audio/*.mp3
-      - name: Copy static download files and fonts
-        run: |
-          cp -r files _build/html/files
-          cp files/404.html _build/html/404.html
-          shopt -s nullglob
-          for f in files/google*.html; do cp "$f" _build/html/; done
-          cp -r fonts _build/html/fonts
-          mkdir -p _build/html/audio
-          cp audio/*.mp3 _build/html/audio/
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check:site
 
       # If a push is "denied to github-actions[bot]", GH_PAGES_DEPLOY_TOKEN was
       # empty; GITHUB_TOKEN cannot push to another repository.
@@ -72,13 +45,12 @@ jobs:
             exit 1
           fi
 
-      # The user Pages repo still uses branch `master` for the live site; `main` had
-      # the MyST build but Pages was not serving it. Overwrite `master` so the apex URL updates.
+      # The user Pages repo still uses branch `master` for the live site.
       - name: Deploy to shishirshakya.github.io
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.GH_PAGES_DEPLOY_TOKEN }}
-          publish_dir: _build/html
+          publish_dir: dist
           publish_branch: master
           external_repository: ShishirShakya/ShishirShakya.github.io
           force_orphan: true

@@ -1,11 +1,11 @@
 # Website (Shishir Shakya)
 
-Personal academic site: CV, publications lists, projects, paper-facing explainers, and Grain of Salt essays built with MyST.
+Personal academic site: CV, publications, projects, paper-facing explainers, and Grain of Salt essays built with Astro.
 
 ## Language
 
 **Publication**:
-A bibliographic record of a research output, maintained in the CV publications list (`book/cv/publications.md` and generated themed pages). This is the work that title-search and Google Scholar should treat as the article, via a DOI and/or a crawlable PDF.
+A bibliographic record of a research output, maintained in `data/publications.yml`. This is the work that title-search and Google Scholar should treat as the article, via a DOI and/or a crawlable PDF.
 _Avoid_: Paper note, Grain of Salt essay, blog post, explainer
 
 **Paper note**:
@@ -33,7 +33,7 @@ One cacheable spoken span inside a Reading, usually one blank-line paragraph, id
 _Avoid_: Unique id, sentence id, chunk, slide notes
 
 **Facts block**:
-The fixed, human-verified claim fields on a Paper note (main finding, one caveat, policy hook, data and setting, plain-language design, Canonical PDF or DOI then Free PDF) that substantive narrative may rely on.
+The fixed, human-verified claim fields on a Paper note (main finding, one caveat, policy hook, data and setting, plain-language design; the Canonical PDF or DOI and Free PDF come from `data/publications.yml`) that substantive narrative may rely on.
 _Avoid_: Abstract paste, unverified AI summary
 
 **Verified**:

@@ -8,15 +8,10 @@ tags:
   - nursing
   - opioids
   - healthcare-quality
-publication_id: shakya-2024-np-sop-opioid-prescribing
 status: verified
 ---
 
 # Nurse practitioner scope of practice and opioid prescribing
-
-Explainer of Shakya et al. (2024), *Health Economics*. Not the journal article.
-
-**Citation**: Shakya, S., & Plemmons, A. (2024). Scope of practice and opioid prescribing behavior of nurse practitioners serving Medicare beneficiaries. *Health Economics*. [Free PDF](https://www.dropbox.com/scl/fi/wfmbm1mc9hqyzhkqp9rxh/Shakya-Plemmons-HE-2024.pdf?rlkey=nlb07mwl20nsox976xla7inhg&st=kp9of3qz&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Medicare Part D Prescriber Summary Table files, 2013-2021, covering all nurse pr
 ### Research design (plain language)
 
 The paper uses nurse practitioner interstate mobility as a source of plausibly exogenous policy variation. Treatment group: NPs moving from Reduced Scope-of-practice to Full Autonomy states. Comparison group: NPs moving from Reduced Scope-of-practice to another Reduced Scope-of-practice state. Difference-in-differences framework compares prescribing behavior before and after the move across both groups. Event studies and robustness checks (policy reversal, covariates, placebo tests) confirm null results.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/wfmbm1mc9hqyzhkqp9rxh/Shakya-Plemmons-HE-2024.pdf?rlkey=nlb07mwl20nsox976xla7inhg&st=kp9of3qz&dl=0)
 
 ## Why it matters
 

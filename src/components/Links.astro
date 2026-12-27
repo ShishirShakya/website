@@ -1,0 +1,10 @@
+---
+import { links } from '../lib/content.mjs';
+const { pub, note = true } = Astro.props;
+const items = links(pub, { note });
+---
+{items.length > 0 && (
+  <ul class="links">
+    {items.map((l) => <li><a href={l.url} aria-label={`${l.label}: ${pub.title}`}>{l.label}</a></li>)}
+  </ul>
+)}

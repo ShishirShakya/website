@@ -8,15 +8,10 @@ tags:
   - finance
   - strategy
   - uncertainty
-publication_id: long-2021-crowdfunding-temporal-actions
 status: verified
 ---
 
 # Temporal actions under uncertainty in crowdfunding campaigns
-
-Explainer of Long et al. (2021), *Frontiers of Entrepreneurship Research*. Not the journal article.
-
-**Citation**: Long, A. J., Shakya, S., Plemmons, A., & Stull, M. (2021). Is Time Really Money? Exploring the Temporal Actions Under Uncertainty in Crowdfunding Campaigns. *Frontiers of Entrepreneurship Research*. [Free PDF](https://www.dropbox.com/scl/fi/0wr1vqkb980vtydusrp4t/ferpapers_4349.pdf?rlkey=il3xqgsy2502c1ywdifaj3ag6&st=ljdqj8xs&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Entrepreneurs face uncertainty throughout the startup process, particularly duri
 ### Research design (plain language)
 
 The paper uses difference-in-differences (DiD) regression to estimate how temporal characteristics change when environmental uncertainty increases. Treatment: post-March 2020 dummy and state-level lockdown implementation. Outcome variables include pre-launch initiation (time spent preparing), post-launch initiation (campaign duration), pre-launch pace (effort intensity), and post-launch pace (update frequency). A second stage uses two-stage least squares (2SLS) to test whether temporal characteristics causally affect campaign performance (pledge amount).
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/0wr1vqkb980vtydusrp4t/ferpapers_4349.pdf?rlkey=il3xqgsy2502c1ywdifaj3ag6&st=ljdqj8xs&dl=0)
 
 ## Why it matters
 
