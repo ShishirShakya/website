@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import { site } from '../lib/content.mjs';
+
+const parts = [
+  ['positions', 'Academic positions', 'academic-positions-and-teaching'],
+  ['education', 'Education', 'education'],
+  ['affiliations', 'Research affiliations', 'research-affiliations'],
+  ['awards', 'Awards', 'awards'],
+  ['service', 'Service', 'service'],
+  ['presentations', 'Presentations', 'presentations'],
+];
+---
+<Base title="CV" description="Curriculum vitae of Shishir Shakya, Assistant Professor of Economics at Appalachian State University.">
+  <h1>CV</h1>
+  <p class="lede">{site.name}, {site.role}, {site.affiliation}.</p>
+  <ul class="actions">
+    <li><a class="button" href={site.cv}>Download CV (PDF)</a></li>
+    <li><a href="/research/">Publications</a></li>
+    <li><a href="/research/#funding">Funding</a></li>
+    <li><a href="/teaching/#mentorship">Mentorship</a></li>
+  </ul>
+  <ul class="jump">{parts.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ul>
+  {parts.map(([id, label, name]) => (
+    <section>
+      <h2 id={id}>{label}</h2>
+      <Section name={name} />
+    </section>
+  ))}
+</Base>

@@ -8,15 +8,10 @@ tags:
   - opioids
   - policy
   - regulation
-publication_id: shakya-2022-must-access-pdmp-retail-opioids
 status: verified
 ---
 
 # Must-access PDMPs and retail opioid sales
-
-Explainer of Shakya et al. (2022), *Contemporary Economic Policy*. Not the journal article.
-
-**Citation**: Shakya, S., & Hodges, C. (2022). Must access prescription drug monitoring programs and retail opioid sales. *Contemporary Economic Policy*. [Free PDF](https://www.dropbox.com/scl/fi/d2yash55gkz0j8wvkn61o/Contemporary-Economic-Policy-2022-Shakya-Must-access-prescription-drug-monitoring-programs-and-retail-opioid-sales.pdf?rlkey=zno0w3llwq2i5kz1ioivdrogo&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ ARCOS database (Drug Enforcement Administration opioid sales tracking), 2006-201
 ### Research design (plain language)
 
 The paper uses difference-in-differences estimation with an interactive fixed effects model (Bai 2009) to account for unobserved time-varying confounders and non-linear state-specific trends. Controls include Good Samaritan laws, marijuana legalization, naloxone access laws, pill mill laws, Medicaid expansion, and state social and economic variables. The design exploits staggered adoption of must-access mandates across states.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/d2yash55gkz0j8wvkn61o/Contemporary-Economic-Policy-2022-Shakya-Must-access-prescription-drug-monitoring-programs-and-retail-opioid-sales.pdf?rlkey=zno0w3llwq2i5kz1ioivdrogo&dl=0)
 
 ## Why it matters
 

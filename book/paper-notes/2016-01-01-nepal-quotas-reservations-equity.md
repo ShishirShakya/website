@@ -8,15 +8,10 @@ tags:
   - equity
   - policy
   - nepal
-publication_id: shakya-2016-nepal-quotas-reservations-equity
 status: verified
 ---
 
 # Quotas and reservations to ensure equity in Nepal
-
-Explainer of Shakya et al. (2016), *Economic Journal of Development Issues*. Not the journal article.
-
-**Citation**: Shakya, S. & Lama, N. (2016). Possible decision rules to allocate quotas and reservations to ensure equity for Nepalese poor. *Economic Journal of Development Issues*, 17(1-2):149-162. [Free PDF](https://www.dropbox.com/scl/fi/bex13j7asy4007n51h3ex/11801.pdf?rlkey=56d65l8c3aw93ehwcw3z98f4c&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Nepal provides quotas and reservations for disadvantaged groups, but these categ
 ### Research design (plain language)
 
 Machine learning (CART) developed simple decision trees based on answerable questions enumerators could verify. Multiple response scenarios tested rule robustness; out-of-sample accuracy measured.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/bex13j7asy4007n51h3ex/11801.pdf?rlkey=56d65l8c3aw93ehwcw3z98f4c&dl=0)
 
 ## Why it matters
 

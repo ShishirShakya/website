@@ -7,15 +7,10 @@ tags:
   - markets
   - commodity-futures
   - natural-resources
-publication_id: ismailova-2020-lumber-futures-announcement
 status: verified
 ---
 
 # Announcement effects in US lumber futures market
-
-Explainer of Ismailova et al. (2020), *Journal of Forest Economics*. Not the journal article.
-
-**Citation**: Ismailova, Z., Etienne, X., Shakya, S., & Mattos, F. (2020). Quantifying the announcement effects in the US lumber futures market. *Journal of Forest Economics*. [Free PDF](https://www.dropbox.com/scl/fi/guc5orscxfxccvng62u7n/Quantifying-The-Announcement-Effects-In-The-U.S.-Lumber-Market.pdf?rlkey=m26fvg1j27xxtrv4zyzcareck&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ US lumber futures price data (Softwood Lumber Futures, CME Group) with identifie
 ### Research design (plain language)
 
 Event-study methodology estimating announcement effect on futures prices and trading volume. Announcement-day returns and volatility compared to non-announcement days. Heterogeneous treatment effects by contract month maturity/volatility. Specifies announcement window (date, duration) to isolate causal effects from confounding factors. Tests whether effects continue or revert quickly, indicating temporary noise versus permanent information processing.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/guc5orscxfxccvng62u7n/Quantifying-The-Announcement-Effects-In-The-U.S.-Lumber-Market.pdf?rlkey=m26fvg1j27xxtrv4zyzcareck&dl=0)
 
 ## Why it matters
 

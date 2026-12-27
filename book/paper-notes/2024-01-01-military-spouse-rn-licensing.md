@@ -8,15 +8,10 @@ tags:
   - licensing
   - military
   - regulation
-publication_id: shakya-2024-military-spouse-rn-licensing
 status: verified
 ---
 
 # Military spouse RN licensing and care access
-
-Explainer of Shakya et al. (2024), *Journal of Regulatory Economics*. Not the journal article.
-
-**Citation**: Shakya, S., Plemmons, A., & Norris, C. (2024). Military spouse licensing: A case study of registered nurses near military bases. *Journal of Regulatory Economics*. [Download](https://link.springer.com/article/10.1007/s11149-024-09480-7)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Military nurses near U.S. military bases; state-level licensing policy reforms f
 ### Research design (plain language)
 
 Comparative analysis of military spouse licensing reforms examining how policy changes affect nurse retention and geographic flexibility.
-
-### PDF or DOI
-
-[Publisher page](https://link.springer.com/article/10.1007/s11149-024-09480-7)
 
 ## Why it matters
 

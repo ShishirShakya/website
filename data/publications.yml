@@ -1,0 +1,577 @@
+# Source of truth for publications and working papers. Keep newest first.
+# publications status: published, forthcoming, or pending (year and status awaiting confirmation).
+# topics: healthcare, substance, institutions, education, reproducibility, regional.
+# note: the file name (without .md) of the matching Paper note in book/paper-notes.
+# featured: order on the home page, with a one-line summary taken from the Paper note.
+# crossref_exception: a reason to accept a known difference from Crossref.
+
+publications:
+- id: score-reproducibility-nature
+  title: Investigating the reproducibility of the social and behavioural sciences
+  authors: Miske, O., ..., Shakya, S., ... et al.
+  venue: Nature
+  year: 2026
+  status: published
+  topics:
+  - reproducibility
+  doi: 10.1038/s41586-026-10203-5
+  pdf: https://repository.essex.ac.uk/42891/1/SCOREreproducibility.fullmanuscript.pdf
+  note: 2026-01-01-score-reproducibility-nature
+- id: score-replicability-nature
+  title: Investigating the replicability of the social and behavioural sciences
+  authors: Tyner, A., ..., Shakya, S., ... et al.
+  venue: Nature
+  year: 2026
+  status: published
+  topics:
+  - reproducibility
+  doi: 10.1038/s41586-025-10078-y
+  preprint: https://osf.io/preprints/metaarxiv/b7x8f
+  note: 2026-01-01-score-replicability-nature
+- id: con-repeal-spending
+  title: 'The impact of repealing Certificate-of-Need laws on healthcare spending: A causal analysis'
+  authors: Bailey, J., & Shakya, S.
+  venue: Health Economics
+  year: null
+  status: pending
+  topics:
+  - healthcare
+- id: development-costs-revolution
+  title: 'The Development Costs of Revolution: Evidence from Violent and Nonviolent Transitions'
+  authors: Shakya, S., Ammons, J., & Mahmood, T.
+  venue: Kyklos
+  year: null
+  status: pending
+  topics:
+  - institutions
+  doi: 10.1111/kykl.70093
+- id: physical-therapy-compact
+  title: 'More Access, Same Workforce: Evidence from the Physical Therapy Compact'
+  authors: Shakya, S., & Nepal, T.
+  venue: Journal of Regulatory Economics
+  year: null
+  status: pending
+  topics:
+  - healthcare
+- id: hospital-closure-ownership-profits
+  title: 'When a Neighbor Closes: Ownership and Hospital Profits'
+  authors: Kanimian, S. & Shakya, S.
+  venue: Eastern Economic Journal
+  year: 2026
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1057/s41302-026-00335-x
+  free_pdf: https://www.dropbox.com/scl/fi/izdybn3pgfkd99rbhtvgk/Kanimian_et_al-2026-Eastern_Economic_Journal.pdf?rlkey=ygyw1k05nr4mvn3n068riofai&st=dcq24u4y&dl=0
+  note: 2026-01-01-hospital-closure-ownership-profits
+- id: town-gown-touchdowns
+  title: 'Town, Gown, and Touchdowns: How Athletic Reclassification Shapes Local Entrepreneurial Ecosystems'
+  authors: Ammons, J. & Shakya, S.
+  venue: Journal of Business Venturing Insights
+  year: 2026
+  status: published
+  topics:
+  - regional
+  doi: 10.1016/j.jbvi.2026.e00638
+  free_pdf: https://www.dropbox.com/scl/fi/n7k1dozqmkxtganwn7jtv/TownGownAndTouchdowns.pdf?rlkey=c9q3ubh1jhvlvi0aawxc4mvl8&st=5vlwa84s&dl=0
+  note: 2026-01-01-town-gown-touchdowns
+- id: mental-health-suicide-jpam
+  title: Access to mental health care services and suicide rates in the United States
+  authors: Shakya, S. and RoyChoudhury, A.
+  venue: Journal of Policy Analysis and Management
+  year: 2026
+  status: published
+  topics:
+  - substance
+  - healthcare
+  doi: 10.1002/pam.70110
+  free_pdf: https://www.dropbox.com/scl/fi/99w08a9akb5vjf1k04ffe/Access-to-Mental-Health-Care-Services-and-Suicide-Rates-in-the-United-States.pdf?rlkey=8g8o5yqhd95o20c9pvzth7npu&st=grdkwgzq&dl=0
+  note: 2026-06-01-mental-health-suicide-jpam
+  related:
+  - label: Op-ed
+    url: https://www.archbridgeinstitute.org/reduce-suicide-rates-by-expanding-psychologists-prescriptive-authority/
+  featured: 1
+  summary: A 10% improvement in access to mental health providers reduces suicide rates by 3%.
+- id: genai-study-groups
+  title: 'The Invisible Hand of Gen-AI: Can AI-Enhanced Study Groups Improve Learning Outcomes?'
+  authors: Babaei-Balderlou, S. and Shakya, S.
+  venue: The Journal of Economic Education
+  year: 2026
+  status: forthcoming
+  topics:
+  - education
+  doi: 10.1080/00220485.2026.2695361
+  note: 2026-03-01-genai-study-groups
+  related:
+  - label: The Conversation
+    url: https://theconversation.com/we-designed-an-ai-tutor-that-helps-college-students-reason-rather-than-give-them-answers-276584
+  - label: Podcast
+    url: https://podcasts.apple.com/ca/podcast/full-episode-bell-bottoms-may-never-die-march-23-2026/id1168275879?i=1000756951575
+- id: covert-regime-change-ideology
+  title: Covert Regime Change and Ideology
+  authors: Ammons, J., Shakya, S. & Zhukov, K.
+  venue: Public Choice
+  year: 2026
+  status: published
+  topics:
+  - institutions
+  doi: 10.1007/s11127-026-01382-w
+  note: 2026-01-01-covert-regime-change-ideology
+- id: social-movements-market-legitimacy
+  title: 'The Invisible Hand Meets the Raised Fist: Social Movements and Market Legitimacy'
+  authors: Shakya, S. and Ammons, J.
+  venue: Journal of Economic Behavior & Organization
+  year: 2025
+  status: published
+  topics:
+  - institutions
+  doi: 10.1016/j.jebo.2025.107390
+  free_pdf: https://www.dropbox.com/scl/fi/gqvbgmgf2midszre44cyf/The-Invisible-Hand-Meets-the-Raised-Fist.pdf?rlkey=fg7jdpiv4w9xlw5tgoyl66j4s&st=0bttotm2&dl=0
+  note: 2025-01-01-social-movements-market-legitimacy
+  featured: 4
+  summary: Nonviolent campaigns that achieve lasting success are associated with substantial improvements in liberal democracy, rule of law, and civil liberties.
+- id: women-successful-revolution
+  title: What do women get from a successful revolution?
+  authors: Ammons, J., Shakya, S., & Callais, J. T.
+  venue: Journal of Institutional Economics
+  year: 2025
+  status: published
+  topics:
+  - institutions
+  doi: 10.1017/s1744137425100222
+  free_pdf: https://www.dropbox.com/scl/fi/691ysf6zimszgb1b3wscz/what-do-women-get-from-a-successful-revolution.pdf?rlkey=1yebirjrvyaq7yl2jt8mdf0ob&st=5rhg36b8&dl=0
+  note: 2025-01-01-women-successful-revolution
+- id: prescription-opioid-spillovers
+  title: 'Prescription opioid spillovers: Retail pharmacy-level analysis'
+  authors: Hodges, C. & Shakya, S.
+  venue: Journal of Substance Use and Addiction Treatment
+  year: 2025
+  status: published
+  topics:
+  - substance
+  doi: 10.1016/j.josat.2025.209725
+  free_pdf: https://www.dropbox.com/scl/fi/sto4f3852u4mbzur56ih1/Prescription-opioid-spillovers_-Retail-pharmacy-level-analysis.pdf?rlkey=mb52o2583pgs17660hkd7d5ke&st=afw12tku&dl=0
+  note: 2025-01-01-prescription-opioid-spillovers
+- id: pa-scope-interstate-relocation
+  title: Scope-of-Practice Regulations and Physician Assistant Inter-State Practice Relocation
+  authors: Nepal, T., & Shakya, S.
+  venue: Journal of Labor Research
+  year: 2025
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1007/s12122-025-09371-6
+  free_pdf: https://www.dropbox.com/scl/fi/tqgnrk9fxrvznrlokdhmk/Shakya-Scope-of-Practice-Regulations-and-Physician-Assistant-Inter-State-Practice-Relocation.pdf?rlkey=usoy1gpnm952ocwktug0tcoac&st=ahe0oxz0&dl=0
+  note: 2025-01-01-pa-scope-interstate-relocation
+- id: maternity-care-deserts-nc
+  title: 'Mapping maternity care deserts: Driving distance and health outcomes in North Carolina'
+  authors: Sugg, M., Shakya, S., Ulrich, S., Runkle, J., & Tyson, J.
+  venue: The Journal of Rural Health
+  year: 2025
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1111/jrh.70020
+  free_pdf: https://www.dropbox.com/scl/fi/6vupzn4iwu2jzzl4gnhtc/The-Journal-of-Rural-Health-2025-Sugg-Mapping-maternity-care-deserts-Driving-distance-and-health-outcomes-in-North.pdf?rlkey=zia9y7p4vinyz5uc72q0lzuct&st=g5om58hn&dl=0
+  note: 2025-01-01-maternity-care-deserts-nc
+  award: NRHA Article of the Year, 2026
+  featured: 3
+  summary: Longer driving distance to obstetric and gynecological providers was associated with worse maternal and infant health results in North Carolina.
+- id: anti-moc-elderly-physician-supply
+  title: Anti-maintenance of certification and elderly physician supply
+  authors: Shakya, S., Nepal, T., Mathew, M., & Timmons, E.
+  venue: Economics Letters
+  year: 2024
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1016/j.econlet.2024.112001
+  free_pdf: https://www.dropbox.com/scl/fi/fqb0916bkwk97m4we1riz/Anti-maintenance-of-certification-and-elderly-physician-supply.pdf?rlkey=2qqz14u2x47qfjy7ravd7d0o7&st=r1x2agmo&dl=0
+  note: 2024-01-01-anti-moc-elderly-physician-supply
+- id: np-sop-opioid-prescribing
+  title: Scope of practice and opioid prescribing behavior of nurse practitioners serving Medicare beneficiaries
+  authors: Shakya, S., & Plemmons, A.
+  venue: Health Economics
+  year: 2024
+  status: published
+  topics:
+  - healthcare
+  - substance
+  doi: 10.1002/hec.4904
+  free_pdf: https://www.dropbox.com/scl/fi/wfmbm1mc9hqyzhkqp9rxh/Shakya-Plemmons-HE-2024.pdf?rlkey=nlb07mwl20nsox976xla7inhg&st=kp9of3qz&dl=0
+  note: 2024-01-01-np-sop-opioid-prescribing
+  featured: 2
+  summary: When nurse practitioners gain full autonomy, their opioid prescribing patterns remain unchanged.
+- id: shale-environmental-policy
+  title: 'Stuck in the middle: The conundrum of firms'' responsiveness to environmental policy in shale production'
+  authors: Scarcioffolo, A., Mugabe, D., & Shakya, S.
+  venue: Applied Economics Letters
+  year: 2024
+  status: published
+  topics:
+  - regional
+  doi: 10.1080/13504851.2024.2388872
+  free_pdf: https://www.dropbox.com/scl/fi/w5kh21t0f5q2uiqjpei98/Stuck-in-the-middle-the-conundrum-of-firms-responsiveness-to-environmental-policy-in-shale-production.pdf?rlkey=j0hb5mevqm08lm11dp9zjscdn&dl=0
+  note: 2024-01-01-shale-environmental-policy
+- id: military-spouse-rn-licensing
+  title: 'Military spouse licensing: A case study of registered nurses near military bases'
+  authors: Shakya, S., Plemmons, A., & Norris, C.
+  venue: Journal of Regulatory Economics
+  year: 2024
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1007/s11149-024-09480-7
+  note: 2024-01-01-military-spouse-rn-licensing
+- id: hospital-ownership-charge-cost
+  title: Hospital ownership changes and charge-to-cost shifts
+  authors: Beniwal, S., & Shakya, S.
+  venue: Economics Letters
+  year: 2024
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1016/j.econlet.2024.111742
+  free_pdf: https://www.dropbox.com/scl/fi/nob6hng0eydoob8ja7d1h/HospitalOwnershipChangeAndCostAnalysis.pdf?rlkey=2qaufyd6evfcatbbtmcwxnex8&dl=0
+  note: 2024-01-01-hospital-ownership-charge-cost
+- id: revolutions-corruption
+  title: Revolutions and corruption
+  authors: Ammons, J., & Shakya, S.
+  venue: Public Choice
+  year: 2024
+  status: published
+  topics:
+  - institutions
+  doi: 10.1007/s11127-024-01173-1
+  note: 2024-01-01-revolutions-corruption
+- id: sud-certificate-of-need
+  title: The effect of substance use Certificate-of-Need laws on access to substance use disorder treatment facilities
+  authors: Shakya, S., & Bretschneider Fries, C.
+  venue: Southern Economic Journal
+  year: 2024
+  status: published
+  topics:
+  - substance
+  - healthcare
+  doi: 10.1002/soej.12689
+  free_pdf: https://www.dropbox.com/scl/fi/fkhpvcf0ico3xjxjcs66b/Southern-Economic-Journal-2024-Shakya-The-effect-of-substance-use-Certificate-of-Need-laws-on-access-to-substance-use.pdf?rlkey=lapu9zmq0x9gwe362ttpeailb&dl=0
+  note: 2024-05-01-sud-certificate-of-need
+- id: pharmacist-idaho
+  title: 'The pharmacist will see you now: Pharmacist prescriptive authority and access to care in Idaho'
+  authors: Shakya, S., Plemmons, A., Bae, K., & Timmons, E.
+  venue: Contemporary Economic Policy
+  year: 2024
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1111/coep.12647
+  note: 2024-06-01-pharmacist-idaho
+- id: grading-policy-email-nudges
+  title: Grading policy, email nudges, and grade outcomes
+  authors: Shakya, S., & Levinstein, M.
+  venue: The Journal of Economic Education
+  year: 2024
+  status: published
+  topics:
+  - education
+  doi: 10.1080/00220485.2024.2372306
+  free_pdf: https://www.dropbox.com/scl/fi/o9seuixtlkn74xdnzljcw/Grading-policy-email-nudges-and-grade-outcomes.pdf?rlkey=i1k0jzv8h55txa5625x35ik1g&dl=0
+  note: 2024-01-01-grading-policy-email-nudges
+- id: afghanistan-gender-gap-tests
+  title: 'Cultural influences on gender gap in test scores: Findings from Afghanistan''s university entrance examination'
+  authors: Shah Mobariz, A., & Shakya, S.
+  venue: Applied Economics Letters
+  year: 2024
+  status: published
+  topics:
+  - education
+  doi: 10.1080/13504851.2024.2332523
+  note: 2024-01-01-afghanistan-gender-gap-tests
+- id: aprn-fpa-border
+  title: 'Advanced practice registered nurse full practice authority, provider supply, and health outcomes: A border analysis'
+  authors: Bae, K., Norris, C., Shakya, S., & Timmons, E.
+  venue: Policy, Politics, and Nursing Practice
+  year: 2023
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1177/15271544231212155
+  free_pdf: https://www.dropbox.com/scl/fi/4vw2vcl9v5ckwrmnjloxk/Advanced-Practice-Registered-Nurse-Full-Practice-Authority-Border-Analysis.pdf?rlkey=c11r6bonquwwn2elijdnxjtgb&dl=0
+  note: 2023-06-01-aprn-fpa-border
+  related:
+  - label: Policy brief
+    url: https://www.commonwealthfoundation.org/wp-content/uploads/2022/11/Expanding-Health-Care-Access.pdf
+- id: public-libraries-crime-kc
+  title: Do public libraries help mitigate crime? Evidence from Kansas City, MO
+  authors: Neto, A., Nowicki, J., & Shakya, S.
+  venue: The Journal of Cultural Economics
+  year: 2023
+  status: published
+  topics:
+  - regional
+  doi: 10.1007/s10824-023-09497-4
+  free_pdf: https://www.dropbox.com/scl/fi/17fe6rp5xi12xcgkkq34i/Do-Public-Libraries.pdf?rlkey=kg5bzwtp370i2n77gcdhrxorq&dl=0
+  note: 2023-01-01-public-libraries-crime-kc
+- id: pdmp-opioid-prescribing
+  title: The effect of prescription drug monitoring programs on county-level opioid prescribing practices and spillovers
+  authors: Shakya, S., & Ruseski, J.
+  venue: Contemporary Economic Policy
+  year: 2023
+  status: published
+  topics:
+  - substance
+  doi: 10.1111/coep.12607
+  free_pdf: https://www.dropbox.com/scl/fi/uwjo6pk4fvri714j9vgzc/Contemporary-Economic-Policy-2023-Shakya-The-effect-of-Prescription-Drug-Monitoring-Programs-on-county-level-opioid.pdf?rlkey=het575mm5mdsgi53gyljbjzok&dl=0
+  note: 2023-05-01-pdmp-opioid-prescribing
+- id: np-fpa-diversity-access
+  title: Exploring the relationship between nurse practitioner full practice authority, nurse practitioner workforce diversity, and disparate primary care access
+  authors: Plemmons, A., Shakya, S., Cato, K., Sadarangani, T., Poghosyan, L., & Timmons, E.
+  venue: Policy, Politics, and Nursing Practice
+  year: 2022
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1177/15271544221138047
+  free_pdf: https://www.dropbox.com/scl/fi/vtfnitm93hofjjdzg95yi/Exploring-the-Relationship-between-Nurse-Practitioner-Full-Practice-Authority-Nurse-Practitioner-Workforce-Diversity-and-Disparate-Primary-Care-Access.pdf?rlkey=716aejw18by42z96qx1qoq3sd&dl=0
+  note: 2022-06-01-np-fpa-diversity-access
+- id: must-access-pdmp-retail-opioids
+  title: Must access prescription drug monitoring programs and retail opioid sales
+  authors: Shakya, S., & Hodges, C.
+  venue: Contemporary Economic Policy
+  year: 2022
+  status: published
+  topics:
+  - substance
+  doi: 10.1111/coep.12586
+  free_pdf: https://www.dropbox.com/scl/fi/d2yash55gkz0j8wvkn61o/Contemporary-Economic-Policy-2022-Shakya-Must-access-prescription-drug-monitoring-programs-and-retail-opioid-sales.pdf?rlkey=zno0w3llwq2i5kz1ioivdrogo&dl=0
+  note: 2022-01-01-must-access-pdmp-retail-opioids
+- id: nurse-licensure-compact-mobility
+  title: Nurse licensure compact and mobility
+  authors: Shakya, S., Ghosh, S., & Norris, C.
+  venue: Journal of Labor Research
+  year: 2022
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1007/s12122-022-09333-2
+  free_pdf: https://www.dropbox.com/scl/fi/wfiwi8em9sbat5u9fcau2/Nurse-Licensure-Compact-and-Mobility.pdf?rlkey=8oved5beoz93zlxvhfzkzxx9i&dl=0
+  note: 2022-01-01-nurse-licensure-compact-mobility
+- id: medicaid-expansion-opioid-supply
+  title: Medicaid expansion and opioid supply policies to address the opioid crisis
+  authors: Shakya, S., & Harrish, S.
+  venue: Drug and Alcohol Dependence Reports
+  year: 2022
+  status: published
+  topics:
+  - substance
+  doi: 10.1016/j.dadr.2022.100042
+  free_pdf: https://www.dropbox.com/scl/fi/7m3j494m07g6dbt9ct1mt/Medicaid-expansion-and-opioid-supply-policies-to-address-the-opioid-overdose-crisis.pdf?rlkey=2s7ealv7uoxfikvteas8kbi3g&dl=0
+  note: 2022-01-01-medicaid-expansion-opioid-supply
+- id: shale-revolution-drilling
+  title: Shale revolution, oil and gas prices, and drilling activities in the United States
+  authors: Shakya, S., Li, B., & Etienne, X.
+  venue: Energy Economics
+  year: 2022
+  status: published
+  topics:
+  - regional
+  doi: 10.1016/j.eneco.2022.105877
+  free_pdf: https://www.dropbox.com/scl/fi/o0yruunqmgeig96pqmlag/Shale-Revolution-Oil-and-Gas-Prices-and-Drilling-Activities-in.pdf?rlkey=2fxzwf5jagb8nwrfnue414eqr&dl=0
+  note: 2022-01-01-shale-revolution-drilling
+- id: spatial-spillovers-productivity-gap
+  title: Spatial spillovers and the productivity-compensation gap in the United States
+  authors: Shakya, S., Plemmons, A., & Sayago-Gomez, J. T.
+  venue: The Annals of Regional Science
+  year: 2022
+  status: published
+  topics:
+  - regional
+  doi: 10.1007/s00168-021-01099-2
+  free_pdf: https://www.dropbox.com/scl/fi/tf99i7zifoqrx9zyyybpj/Spatial-Spillovers-and-the-Productivity-Compensation.pdf?rlkey=kklhwmtat547j88dp7ghz4xwx&dl=0
+  note: 2022-01-01-spatial-spillovers-productivity-gap
+- id: nepal-earthquake-labor-migration
+  title: 'Natural disasters and labor migration: Evidence from Nepal''s earthquake'
+  authors: Shakya, S., Basnet, S., & Paudel, J.
+  venue: World Development
+  year: 2022
+  status: published
+  topics:
+  - regional
+  doi: 10.1016/j.worlddev.2021.105748
+  free_pdf: https://www.dropbox.com/scl/fi/883lv35mzgnhdfnlmyeqt/Natural-disasters-and-labor-migration-Evidence-from-Nepal-s-earthquake.pdf?rlkey=8in4xafkl8su5e950dpn0uqrn&dl=0
+  note: 2022-01-01-nepal-earthquake-labor-migration
+- id: productivity-spillovers-compensation
+  title: Productivity spillovers and the productivity-compensation gap
+  authors: Shakya, S., & Plemmons, A.
+  venue: Spatial Economic Analysis
+  year: 2022
+  status: published
+  topics:
+  - regional
+  doi: 10.1080/17421772.2021.2020889
+  free_pdf: https://www.dropbox.com/scl/fi/0hspku758et24sw781ara/Shakya-Plemmons-SEA-2022.pdf?rlkey=y5ndrb1jilznbzzwfyxkmkdwa&dl=0
+  note: 2022-01-01-productivity-spillovers-compensation
+- id: crowdfunding-temporal-actions
+  title: Is Time Really Money? Exploring the Temporal Actions Under Uncertainty in Crowdfunding Campaigns
+  authors: Long, A. J., Shakya, S., Plemmons, A., & Stull, M.
+  venue: Frontiers of Entrepreneurship Research
+  year: 2021
+  status: published
+  topics:
+  - regional
+  free_pdf: https://www.dropbox.com/scl/fi/0wr1vqkb980vtydusrp4t/ferpapers_4349.pdf?rlkey=il3xqgsy2502c1ywdifaj3ag6&st=ljdqj8xs&dl=0
+  note: 2021-01-01-crowdfunding-temporal-actions
+- id: fracking-boom-rural-crime
+  title: 'The fracking boom and crime rates in the rural American states: Some critical insights'
+  authors: Shakya, S., & Sohag, K.
+  venue: The Extractive Industries and Society
+  year: 2021
+  status: published
+  topics:
+  - regional
+  doi: 10.1016/j.exis.2021.100948
+  free_pdf: https://www.dropbox.com/scl/fi/sa9pq8amlw5hzhizqrt44/The-fracking-boom-and-crime-rates-in-rural-American-states-Some-critical-insights.pdf?rlkey=lo4r0ed4d3bo2gte4gctizy7d&dl=0
+  note: 2021-01-01-fracking-boom-rural-crime
+- id: economic-freedom-startups
+  title: The impact of economic freedom on startups
+  authors: Shakya, S., & Plemmons, A.
+  venue: Journal of Regional Analysis and Policy
+  year: 2021
+  status: published
+  topics:
+  - institutions
+  - regional
+  pdf: https://jrap.scholasticahq.com/article/18968-the-impact-of-economic-freedom-on-startups/attachment/50505.pdf
+  note: 2021-01-01-economic-freedom-startups
+- id: vermont-abortion-bill
+  title: The political economy of Vermont's abortion bill
+  authors: Shakya, S., Erfanian, E., & Scarcioffolo, A.
+  venue: Applied Economics Letters
+  year: 2020
+  status: published
+  topics:
+  - institutions
+  doi: 10.1080/13504851.2020.1854663
+  note: 2020-01-01-vermont-abortion-bill
+- id: np-sop-medicare-mobility
+  title: Does scope of practice affect mobility of nurse practitioners serving Medicare beneficiaries?
+  authors: Shakya, S., & Plemmons, A.
+  venue: Journal of Labor Research
+  year: 2020
+  status: published
+  topics:
+  - healthcare
+  doi: 10.1007/s12122-020-09308-1
+  free_pdf: https://www.dropbox.com/scl/fi/va11jwf56xhnqmwdi985j/Does-Scope-of-Practice-Affect-Mobility-of-Nurse-Practitioners-Serving-Medicare-Beneficiaries.pdf?rlkey=htja0s8nr7ifete5a7jy5f3r4&dl=0
+  note: 2020-01-01-np-sop-medicare-mobility
+- id: lumber-futures-announcement
+  title: Quantifying the announcement effects in the US lumber futures market
+  authors: Ismailova, Z., Etienne, X., Shakya, S., & Mattos, F.
+  venue: Journal of Forest Economics
+  year: 2020
+  status: published
+  topics:
+  - regional
+  doi: 10.1561/112.00000519
+  free_pdf: https://www.dropbox.com/scl/fi/guc5orscxfxccvng62u7n/Quantifying-The-Announcement-Effects-In-The-U.S.-Lumber-Market.pdf?rlkey=m26fvg1j27xxtrv4zyzcareck&dl=0
+  note: 2020-01-01-lumber-futures-announcement
+- id: vermont-anti-fracking
+  title: The political economy of Vermont's anti-fracking movement
+  authors: Hall, J. C., Scarcioffolo, A. R., & Shakya, S.
+  venue: Journal of Public Finance and Public Choice
+  year: 2020
+  status: published
+  topics:
+  - institutions
+  - regional
+  doi: 10.1332/251569120x15814140463976
+  free_pdf: https://www.dropbox.com/scl/fi/xoxrp260dapkl450x60an/The-Political-Economy-of-Vermont-s-Anti-fracking.pdf?rlkey=vpf8i84sj0s3y4a66d3qsa8lb&dl=0
+  note: 2020-01-01-vermont-anti-fracking
+- id: score-bersani-doherty-replication
+  title: Replication of a research claim from Bersani and Doherty (2013)
+  authors: Shakya, S. & Sevigny, E.
+  venue: Center for Open Science, Systematizing Confidence in Open Research and Evidence (SCORE) Project
+  year: 2020
+  status: published
+  topics:
+  - reproducibility
+  project: https://osf.io/9bme4
+  note: 2020-01-01-score-bersani-doherty-replication
+- id: federal-regulations-energy-output
+  title: Federal regulations and US energy sector output
+  authors: Hall, J. & Shakya, S.
+  venue: Oil, Gas, Energy Quarterly
+  details: 68(2):229-241
+  year: 2019
+  status: published
+  topics:
+  - institutions
+  - regional
+  free_pdf: https://www.dropbox.com/scl/fi/evx1qev6p272vi87ogv3p/Federal-Regulations-and-U.S.-Energy-Sector-Output.pdf?rlkey=ewrftnbawujwqsaiqqvhko9m7&dl=0
+  note: 2019-01-01-federal-regulations-energy-output
+- id: electricity-consumption-nepal
+  title: 'Electricity consumption and economic growth: empirical evidence from a resource-rich landlocked economy'
+  authors: Shakya, S., Nepal, R., & Sharma, K.
+  venue: International Journal of Global Energy Issues
+  details: 41(5-6):226-247
+  year: 2018
+  status: published
+  topics:
+  - regional
+  doi: 10.1504/ijgei.2018.097139
+  note: 2018-01-01-electricity-consumption-nepal
+- id: nepal-quotas-reservations-equity
+  title: Possible decision rules to allocate quotas and reservations to ensure equity for Nepalese poor
+  authors: Shakya, S. & Lama, N.
+  venue: Economic Journal of Development Issues
+  details: 17(1-2):149-162
+  year: 2016
+  status: published
+  topics:
+  - institutions
+  - regional
+  doi: 10.3126/ejdi.v17i1-2.14525
+  free_pdf: https://www.dropbox.com/scl/fi/bex13j7asy4007n51h3ex/11801.pdf?rlkey=56d65l8c3aw93ehwcw3z98f4c&dl=0
+  note: 2016-01-01-nepal-quotas-reservations-equity
+working_papers:
+- title: Childcare Regulation and Childcare Access
+  authors: Starr K. & Shakya, S.
+  venue: Southern Economic Journal
+  status: revise-and-resubmit
+- title: 'The deep roots of revolution: Folklore and revolts'
+  authors: Shakya, S. and Ammons, J.
+  venue: Journal of Public Finance and Public Choice
+  status: revise-and-resubmit
+- title: 'Healthcare Policy Spillovers: Impact on Nurse Practitioners and Health Outcomes in North Carolina'
+  authors: Shakya, S., Morgan, A., Orozco, E., & Timmons, E.
+  venue: Journal of Regulatory Economics
+  status: revise-and-resubmit
+  preprint: https://ssrn.com/abstract=6064866
+- title: Impact of Affordable Care Act Medicaid Expansion on Appointment Wait Time in Community Medical Centers
+  authors: Beniwal, S., Shakya, S., Kanimian, S., & Anderson, D.
+  venue: The American Journal of Managed Care
+  status: revise-and-resubmit
+- title: 'Scrubbed Down: Nurse Practitioner Scope of Practice and Entrepreneurship in the United States'
+  authors: Shakya, S., Bedi, J., and Plemmons, A.
+  venue: Journal of Business Venturing
+  status: revise-and-resubmit
+- title: 'Legislative party cohesion and institutional checks and balances: Cross-country evidence, 1950-2024'
+  authors: Shakya, S. & Ammons, J.
+  venue: Journal of Comparative Economics
+  status: under-review
+- title: 'Geographic Access to Maternity Care and the Hidden Burden of Maternal Mental Health: A Spatial Analysis of Diagnosis Disparities in North Carolina'
+  authors: Sugg, M., Ulrich, S., Runkle, J., and Shakya, S.
+  venue: Obstetrics & Gynecology
+  status: under-review
+- title: 'Unintended endings: The effects of municipal massage therapist licensing on crime'
+  authors: Deyo, D., Shakya, S., Ampaabeng, K., Norris, C., & Timmons, E.
+  venue: Southern Economic Journal
+  status: under-review
+- title: 'Closing time: Impacts of deportation on entrepreneurship'
+  authors: Bedi, J., Shakya, S., & Jia, S.
+  venue: Journal of Labor Research
+  status: under-review
+- title: Physician Associate Practice Modernization in North Dakota
+  authors: Shakya, S. & Timmons, E.
+  venue: Health Policy
+  status: under-review

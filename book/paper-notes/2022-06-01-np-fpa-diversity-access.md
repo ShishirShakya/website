@@ -7,15 +7,10 @@ tags:
   - healthcare
   - scope-of-practice
   - nursing
-publication_id: plemmons-2022-np-fpa-diversity-access
 status: verified
 ---
 
 # Nurse practitioner FPA, workforce diversity, and access
-
-Explainer of Plemmons et al. (2023), *Policy, Politics, & Nursing Practice*. Not the journal article.
-
-**Citation**: Plemmons, A., Shakya, S., Cato, K., Sadarangani, T., Poghosyan, L., & Timmons, E. (2023). Exploring the relationship between nurse practitioner full practice authority, nurse practitioner workforce diversity, and disparate primary care access. *Policy, Politics, & Nursing Practice*, 24(1), 26-35. https://doi.org/10.1177/15271544221138047 [Free PDF](https://www.dropbox.com/scl/fi/vtfnitm93hofjjdzg95yi/Exploring-the-Relationship-between-Nurse-Practitioner-Full-Practice-Authority-Nurse-Practitioner-Workforce-Diversity-and-Disparate-Primary-Care-Access.pdf?rlkey=716aejw18by42z96qx1qoq3sd&dl=0)
 
 ## Facts
 
@@ -41,10 +36,6 @@ The U.S. faces a critical shortage of primary care physicians (expected 17,800-4
 ### Research design (plain language)
 
 Descriptive and quantitative observational study with difference-in-differences analysis. Researchers compared the racial/ethnic composition of the NP workforce to state population composition using maps and descriptive statistics. They then used a generalized difference-in-differences regression model to examine whether states that granted FPA to NPs experienced changes in the race/ethnicity of Medicare beneficiaries served by NPs, treating FPA adoption as a natural policy experiment across states.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1177/15271544221138047) · [Free PDF](https://www.dropbox.com/scl/fi/vtfnitm93hofjjdzg95yi/Exploring-the-Relationship-between-Nurse-Practitioner-Full-Practice-Authority-Nurse-Practitioner-Workforce-Diversity-and-Disparate-Primary-Care-Access.pdf?rlkey=716aejw18by42z96qx1qoq3sd&dl=0)
 
 ## Why it matters
 

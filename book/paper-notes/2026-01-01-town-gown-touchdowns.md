@@ -7,15 +7,10 @@ tags:
   - institutional
   - entrepreneurship
   - education
-publication_id: ammons-2026-town-gown-touchdowns
 status: verified
 ---
 
 # Athletic reclassification and local entrepreneurial ecosystems
-
-Explainer of Ammons et al. (2026), *Journal of Business Venturing Insights*. Not the journal article.
-
-**Citation**: Ammons, J. & Shakya, S. (2026). Town, Gown, and Touchdowns: How Athletic Reclassification Shapes Local Entrepreneurial Ecosystems. *Journal of Business Venturing Insights*, 26, e00638. [DOI](https://doi.org/10.1016/j.jbvi.2026.e00638). [Free PDF](https://www.dropbox.com/scl/fi/n7k1dozqmkxtganwn7jtv/TownGownAndTouchdowns.pdf?rlkey=c9q3ubh1jhvlvi0aawxc4mvl8&st=5vlwa84s&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ US business records from 2003 to 2023 using Data Axle, covering approximately 30
 ### Research design (plain language)
 
 The paper uses a staggered difference-in-differences design, comparing business results (establishment counts, sales, employment) in areas around schools that reclassified with similar areas around schools that did not. To avoid bias from schools that move multiple times, the analysis restricts the sample to institutions with a single, permanent reclassification. Institution and year fixed effects account for time-invariant institutional differences and common year shocks. Institution-specific trends allow each school to have a different pre-treatment trajectory. Analysis is done separately for upward and downward moves and by distance band, to test whether effects decay with distance and whether higher-profile moves reach farther.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1016/j.jbvi.2026.e00638) · [Free PDF](https://www.dropbox.com/scl/fi/n7k1dozqmkxtganwn7jtv/TownGownAndTouchdowns.pdf?rlkey=c9q3ubh1jhvlvi0aawxc4mvl8&st=5vlwa84s&dl=0)
 
 ## Why it matters
 

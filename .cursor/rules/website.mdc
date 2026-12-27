@@ -1,0 +1,12 @@
+---
+description: Site layout and where content lives
+globs: data/**,src/**,book/**
+alwaysApply: false
+---
+
+# Website (this repo)
+
+- `data/publications.yml` is the source of truth for publications and working papers. Give each publication explicit topics.
+- Do not repeat citations or DOI links inside Paper notes. They are rendered from `data/publications.yml`.
+- Keep essays in `book/grain-of-salt/` and keep the `{show-read}` syntax, which the local audio tooling reads.
+- Old MyST URLs redirect through `src/lib/routes.mjs`.

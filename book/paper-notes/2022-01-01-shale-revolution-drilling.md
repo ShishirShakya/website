@@ -8,15 +8,10 @@ tags:
   - natural-resources
   - markets
   - information-dynamics
-publication_id: shakya-2022-shale-revolution-drilling
 status: verified
 ---
 
 # Shale revolution, oil and gas prices, and drilling
-
-Explainer of Shakya et al. (2022), *Energy Economics*. Not the journal article.
-
-**Citation**: Shakya, S., Li, B., & Etienne, X. (2022). Shale revolution, oil and gas prices, and drilling activities in the United States. *Energy Economics*. [Free PDF](https://www.dropbox.com/scl/fi/o0yruunqmgeig96pqmlag/Shale-Revolution-Oil-and-Gas-Prices-and-Drilling-Activities-in.pdf?rlkey=2fxzwf5jagb8nwrfnue414eqr&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ US oil and natural gas industries spanning pre-shale through modern unconvention
 ### Research design (plain language)
 
 Time-varying rolling window approach to identify gradual changes in information transmission. Three hypotheses tested: (1) information spillover between drilling/investment and prices, (2) increased spillover intensity since shale boom, (3) natural gas prices and drilling increasingly important transmitters post-shale. Does not assume discrete regime shift but models continuous evolution.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/o0yruunqmgeig96pqmlag/Shale-Revolution-Oil-and-Gas-Prices-and-Drilling-Activities-in.pdf?rlkey=2fxzwf5jagb8nwrfnue414eqr&dl=0)
 
 ## Why it matters
 

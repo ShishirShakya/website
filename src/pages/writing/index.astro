@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { essays, essayUrl, formatDate } from '../../lib/content.mjs';
+---
+<Base title="Writing" description="Grain of Salt: first-person essays by Shishir Shakya on memoir, meaning, teaching, and the craft of a life.">
+  <h1>Writing</h1>
+  <p class="lede">Grain of Salt is my collection of first-person essays on memoir, meaning, teaching, and the craft of a life. These are my views, not research claims.</p>
+  <ul class="plain-list">
+    {essays.map((e) => (
+      <li>
+        <a href={essayUrl(e.slug)}>{e.title}</a>
+        <p class="muted small ui"><time datetime={e.date}>{formatDate(e.date)}</time>{e.hasReading && ', audio Reading available'}</p>
+        <p>{e.description}</p>
+      </li>
+    ))}
+  </ul>
+</Base>

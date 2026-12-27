@@ -7,15 +7,10 @@ tags:
   - research-methods
   - replicability
   - crime
-publication_id: shakya-2020-score-bersani-doherty-replication
 status: verified
 ---
 
 # Replication of Bersani and Doherty 2013
-
-Explainer of Shakya et al. (2020), *Center for Open Science, Systematizing Confidence in Open Research and Evidence (SCORE) Project*. Not the journal article.
-
-**Citation**: Shakya, S. & Sevigny, E. (2020). Replication of a research claim from Bersani and Doherty (2013). *Center for Open Science, Systematizing Confidence in Open Research and Evidence (SCORE) Project*. [Download](https://osf.io/9bme4)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Replication study coordinated through Center for Open Science SCORE Project, att
 ### Research design (plain language)
 
 Systematic replication protocol applied to test whether original research results can be reproduced using similar or identical methodology with independent samples.
-
-### PDF or DOI
-
-[OSF Project](https://osf.io/9bme4) · [PDF](https://osf.io/9bme4)
 
 ## Why it matters
 

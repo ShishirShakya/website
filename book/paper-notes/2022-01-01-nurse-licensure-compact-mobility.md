@@ -8,15 +8,10 @@ tags:
   - regulation
   - labor
   - licensing
-publication_id: shakya-2022-nurse-licensure-compact-mobility
 status: verified
 ---
 
 # Nurse licensure compact and mobility
-
-Explainer of Shakya et al. (2022), *Journal of Labor Research*. Not the journal article.
-
-**Citation**: Shakya, S., Ghosh, S., & Norris, C. (2022). Nurse licensure compact and mobility. *Journal of Labor Research*. [Free PDF](https://www.dropbox.com/scl/fi/wfiwi8em9sbat5u9fcau2/Nurse-Licensure-Compact-and-Mobility.pdf?rlkey=8oved5beoz93zlxvhfzkzxx9i&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ State-level analysis as of March 2021 with 34 states in compact; regression anal
 ### Research design (plain language)
 
 Quasi-experimental regression design exploited state-level staggered NLC adoptions to identify causal effects, comparing mobility changes within states over time.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/wfiwi8em9sbat5u9fcau2/Nurse-Licensure-Compact-and-Mobility.pdf?rlkey=8oved5beoz93zlxvhfzkzxx9i&dl=0)
 
 ## Why it matters
 

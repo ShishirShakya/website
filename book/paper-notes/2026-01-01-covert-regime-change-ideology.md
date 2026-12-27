@@ -7,15 +7,10 @@ tags:
   - political-economy
   - institutions
   - policy
-publication_id: ammons-2026-covert-regime-change
 status: verified
 ---
 
 # Covert regime change and ideology
-
-Explainer of Ammons et al. (2026), *Public Choice*. Not the journal article.
-
-**Citation**: Ammons, J., Shakya, S. & Zhukov, K. (2026). Covert Regime Change and Ideology. *Public Choice*. [Download](https://link.springer.com/article/10.1007/s11127-026-01382-w)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Covert regime change operations dataset; historical analysis from early 20th cen
 ### Research design (plain language)
 
 Comparative analysis of covert regime change cases examining how ideological factors predict intervention results and post-intervention governance quality.
-
-### PDF or DOI
-
-[Publisher page](https://link.springer.com/article/10.1007/s11127-026-01382-w)
 
 ## Why it matters
 

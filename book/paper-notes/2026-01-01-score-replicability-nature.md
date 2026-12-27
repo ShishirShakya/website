@@ -7,15 +7,10 @@ tags:
   - research-methods
   - replicability
   - science-policy
-publication_id: tyner-2026-score-replicability
 status: verified
 ---
 
 # Investigating replicability in the social and behavioral sciences
-
-Explainer of Tyner et al. (2026), *Nature*. Not the journal article.
-
-**Citation**: Tyner, A., ..., Shakya, S., ... et al. (2026). Investigating the replicability of the social and behavioural sciences. *Nature*. [DOI](https://doi.org/10.1038/s41586-025-10078-y). [PDF](https://osf.io/preprints/metaarxiv/b7x8f)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Large-scale replication study of social and behavioral science findings; Systema
 ### Research design (plain language)
 
 Coordinated replication of many published studies using standardized protocols to measure what percentage of original findings successfully replicate.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1038/s41586-025-10078-y) · [PDF](https://osf.io/preprints/metaarxiv/b7x8f)
 
 ## Why it matters
 

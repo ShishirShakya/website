@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { essays, formatDate } from '../../lib/content.mjs';
+
+export function getStaticPaths() {
+  return essays.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+---
+<Base title={e.title} description={e.description}>
+  <article>
+    <p class="kicker"><a href="/writing/">Grain of Salt</a></p>
+    <h1>{e.title}</h1>
+    <p class="muted small ui"><time datetime={e.date}>{formatDate(e.date)}</time>. A personal view, not a research claim.</p>
+    <div class="prose" set:html={e.html} />
+  </article>
+</Base>

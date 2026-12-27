@@ -7,17 +7,10 @@ tags:
   - healthcare
   - mental-health
   - policy
-publication_id: shakya-2026-mental-health-suicide-jpam
 status: verified
 ---
 
 # Access to mental health care and suicide rates
-
-Explainer of Shakya et al. (2026), *Journal of Policy Analysis and Management*. Not the journal article.
-
-**Citation**: Shakya, S. and RoyChoudhury, A. (2026). Access to mental health care services and suicide rates in the United States. *Journal of Policy Analysis and Management*. [Free PDF](https://www.dropbox.com/scl/fi/99w08a9akb5vjf1k04ffe/Access-to-Mental-Health-Care-Services-and-Suicide-Rates-in-the-United-States.pdf?rlkey=8g8o5yqhd95o20c9pvzth7npu&st=grdkwgzq&dl=0)
-
-Related popular writing: [Archbridge Institute op-ed](https://www.archbridgeinstitute.org/reduce-suicide-rates-by-expanding-psychologists-prescriptive-authority/).
 
 ## Facts
 
@@ -40,10 +33,6 @@ County-level panel data from 2016-2019 tracking the universe of psychiatric and 
 ### Research design (plain language)
 
 Instrumental variable approach using state implementation of psychologist prescriptive authority (RxP) laws as an exogenous instrument to address endogeneity between provider location and suicidality. Two-stage least squares regression with arcsinh-arcsinh specification on 12,556 county-year observations.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/99w08a9akb5vjf1k04ffe/Access-to-Mental-Health-Care-Services-and-Suicide-Rates-in-the-United-States.pdf?rlkey=8g8o5yqhd95o20c9pvzth7npu&st=grdkwgzq&dl=0)
 
 ## Why it matters
 

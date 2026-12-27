@@ -15,6 +15,7 @@ downloads/
 eggs/
 .eggs/
 lib/
+!src/lib/
 lib64/
 parts/
 sdist/
@@ -112,7 +113,9 @@ ENV/
 .cursor/rules/slop_list*.json
 .cursor/rules/banned-ai-slop-words.mdc
 
-# MyST / Jupyter Book build outputs
+# Build outputs
+node_modules/
+.astro/
 _build/
 book-clean/
 
@@ -128,8 +131,8 @@ book-*/images/
 *.zip
 
 # --- Public site vs local-only ---
-# Public (do commit): myst.yml, index.md, custom.css, logo, fonts/,
-# book/ pages and images, files/ (404, downloads, reading-player.html),
+# Public (do commit): src/, data/, checks/, logo, fonts/,
+# book/ pages and images, files/ (downloads, reading-player.html),
 # joined Readings audio/*.mp3, .github/workflows.
 #
 # Local only (do not commit):

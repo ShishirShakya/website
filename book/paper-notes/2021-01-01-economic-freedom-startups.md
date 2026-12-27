@@ -7,15 +7,10 @@ tags:
   - entrepreneurship
   - institutions
   - policy
-publication_id: shakya-2021-economic-freedom-startups
 status: verified
 ---
 
 # Economic freedom and startup formation
-
-Explainer of Shakya et al. (2021), *Journal of Regional Analysis and Policy*. Not the journal article.
-
-**Citation**: Shakya, S., & Plemmons, A. (2021). The impact of economic freedom on startups. *Journal of Regional Analysis and Policy*. [PDF](https://jrap.scholasticahq.com/article/18968-the-impact-of-economic-freedom-on-startups/attachment/50505.pdf)
 
 ## Facts
 
@@ -38,10 +33,6 @@ U.S. data 2005-2015 using Kauffman Startup Activities Index (startup density: fi
 ### Research design (plain language)
 
 Post-double-selection LASSO methodology identified causal effects among multiple dimensions of economic freedom while controlling for relevant covariates.
-
-### PDF or DOI
-
-[PDF](https://jrap.scholasticahq.com/article/18968-the-impact-of-economic-freedom-on-startups/attachment/50505.pdf)
 
 ## Why it matters
 

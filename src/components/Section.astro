@@ -1,0 +1,6 @@
+---
+import { section } from '../lib/content.mjs';
+const { name, shift = 1, filter } = Astro.props;
+const { html } = section(name, { shift, filter });
+---
+<div class="prose" set:html={html} />

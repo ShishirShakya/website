@@ -7,15 +7,10 @@ tags:
   - education
   - policy
   - teaching-and-learning
-publication_id: shakya-2024-grading-policy-email-nudges
 status: verified
 ---
 
 # Grading policy, email nudges, and grade outcomes
-
-Explainer of Shakya et al. (2024), *The Journal of Economic Education*. Not the journal article.
-
-**Citation**: Shakya, S., & Levinstein, M. (2024). Grading policy, email nudges, and grade outcomes. *The Journal of Economic Education*. [Free PDF](https://www.dropbox.com/scl/fi/o9seuixtlkn74xdnzljcw/Grading-policy-email-nudges-and-grade-outcomes.pdf?rlkey=i1k0jzv8h55txa5625x35ik1g&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Professor-sent email reminders to students scoring below 30 points on weekly ass
 ### Research design (plain language)
 
 Difference-in-differences approach using observational data where treatment assignment was conditional on prior performance (part-I score). Exploited university power outages as natural experiment for robustness (triple difference-in-differences). Conducted 1,000 permutation tests to verify results were not due to chance.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/o9seuixtlkn74xdnzljcw/Grading-policy-email-nudges-and-grade-outcomes.pdf?rlkey=i1k0jzv8h55txa5625x35ik1g&dl=0)
 
 ## Why it matters
 

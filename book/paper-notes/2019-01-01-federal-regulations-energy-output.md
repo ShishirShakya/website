@@ -7,15 +7,10 @@ tags:
   - energy
   - regulation
   - policy
-publication_id: hall-2019-federal-regulations-energy-output
 status: verified
 ---
 
 # Federal regulations and US energy sector output
-
-Explainer of Hall et al. (2019), *Oil, Gas, Energy Quarterly*. Not the journal article.
-
-**Citation**: Hall, J. & Shakya, S. (2019). Federal regulations and US energy sector output. *Oil, Gas, Energy Quarterly*, 68(2):229-241. [Free PDF](https://www.dropbox.com/scl/fi/evx1qev6p272vi87ogv3p/Federal-Regulations-and-U.S.-Energy-Sector-Output.pdf?rlkey=ewrftnbawujwqsaiqqvhko9m7&dl=0)
 
 ## Facts
 
@@ -38,10 +33,6 @@ U.S. energy sector data analyzed using panel ARDL model; regulatory burden measu
 ### Research design (plain language)
 
 Panel ARDL model capturing dynamic relationships and lags between regulatory changes and sector output. Inverted U-shape suggests different regulatory regimes have opposing effects.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/evx1qev6p272vi87ogv3p/Federal-Regulations-and-U.S.-Energy-Sector-Output.pdf?rlkey=ewrftnbawujwqsaiqqvhko9m7&dl=0)
 
 ## Why it matters
 

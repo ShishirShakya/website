@@ -8,15 +8,10 @@ tags:
   - nursing
   - healthcare
   - workforce
-publication_id: shakya-2020-np-sop-medicare-mobility
 status: verified
 ---
 
 # Scope of practice and NP mobility serving Medicare beneficiaries
-
-Explainer of Shakya et al. (2020), *Journal of Labor Research*. Not the journal article.
-
-**Citation**: Shakya, S., & Plemmons, A. (2020). Does scope of practice affect mobility of nurse practitioners serving Medicare beneficiaries? *Journal of Labor Research*. [Free PDF](https://www.dropbox.com/scl/fi/va11jwf56xhnqmwdi985j/Does-Scope-of-Practice-Affect-Mobility-of-Nurse-Practitioners-Serving-Medicare-Beneficiaries.pdf?rlkey=htja0s8nr7ifete5a7jy5f3r4&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Medicare Part D Prescriber Public Use Files matched with National Provider Ident
 ### Research design (plain language)
 
 The paper analyzes individual nurse practitioners' location decisions across states with different scope-of-practice regimes. Regression analysis examines the probability of out-of-state moves for NPs practicing in each state type. A second analysis compares the destination-state choices of relocating NPs, testing whether they preferentially choose full-practice versus restricted-practice states. The design controls for state economic and demographic characteristics that might influence NP location independent of scope of practice.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/va11jwf56xhnqmwdi985j/Does-Scope-of-Practice-Affect-Mobility-of-Nurse-Practitioners-Serving-Medicare-Beneficiaries.pdf?rlkey=htja0s8nr7ifete5a7jy5f3r4&dl=0)
 
 ## Why it matters
 

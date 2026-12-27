@@ -6,15 +6,10 @@ description: Pharmacist prescriptive authority in Idaho increased Medicare Part 
 tags:
   - healthcare
   - scope-of-practice
-publication_id: shakya-2024-pharmacist-idaho
 status: verified
 ---
 
 # Pharmacist prescriptive authority in Idaho
-
-Explainer of Shakya et al. (2024), *Contemporary Economic Policy*. Not the journal article.
-
-**Citation**: Shakya, S., Plemmons, A., Bae, K., & Timmons, E. (2024). The pharmacist will see you now: Pharmacist prescriptive authority and access to care in Idaho. *Contemporary Economic Policy*. [Download](https://onlinelibrary.wiley.com/doi/full/10.1111/coep.12647)
 
 ## Facts
 
@@ -37,10 +32,6 @@ Medicare beneficiaries in Idaho following HB 191 (2018); permitted pharmacists t
 ### Research design (plain language)
 
 Evaluation of Idaho's pioneering pharmacist prescriptive authority policy measuring claims and fill data before and after July 2018 Board of Pharmacy implementation rules.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1111/coep.12647) · [Publisher page](https://onlinelibrary.wiley.com/doi/full/10.1111/coep.12647)
 
 ## Why it matters
 

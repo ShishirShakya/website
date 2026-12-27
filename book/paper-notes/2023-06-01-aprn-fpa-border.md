@@ -7,17 +7,12 @@ tags:
   - healthcare
   - scope-of-practice
   - nursing
-publication_id: bae-2023-aprn-fpa-border
 status: verified
 ---
 
 # APRN full practice authority, supply, and outcomes
 
-Explainer of Bae et al. (2023), *Policy, Politics, & Nursing Practice*. Not the journal article.
-
-**Citation**: Bae, K., Norris, C., Shakya, S., & Timmons, E. (2023). Advanced practice registered nurse full practice authority, provider supply, and health outcomes: A border analysis. *Policy, Politics, & Nursing Practice*, 1-8. https://doi.org/10.1177/15271544231212155 [Free PDF](https://www.dropbox.com/scl/fi/4vw2vcl9v5ckwrmnjloxk/Advanced-Practice-Registered-Nurse-Full-Practice-Authority-Border-Analysis.pdf?rlkey=c11r6bonquwwn2elijdnxjtgb&dl=0)
-
-**Related policy writing**: Commonwealth Foundation brief on Maryland lessons for Pennsylvania; NC FPA materials on the [policy briefs](../cv/policy-briefs.md) page.
+**Related policy writing**: Commonwealth Foundation brief on Maryland lessons for Pennsylvania; NC FPA materials on the [policy briefs](/policy/#policy-briefs) page.
 
 ## Facts
 
@@ -44,10 +39,6 @@ The U.S. faces a critical primary care physician shortage, with 17,000-48,000 ph
 ### Research design (plain language)
 
 Border contiguity-based difference-in-differences analysis comparing geographically similar Maryland and Pennsylvania counties across state lines. Researchers examined provider density data (2016-2021) using NPPES to identify all practicing nurse practitioners and certified nurse midwives per 100,000 residents. Separate cross-sectional analysis examined county-level health results (2022) using regression analysis with year fixed effects and state-level clustered standard errors. No additional covariates were included to avoid collider bias.
-
-### PDF or DOI
-
-[DOI](https://doi.org/10.1177/15271544231212155) · [Free PDF](https://www.dropbox.com/scl/fi/4vw2vcl9v5ckwrmnjloxk/Advanced-Practice-Registered-Nurse-Full-Practice-Authority-Border-Analysis.pdf?rlkey=c11r6bonquwwn2elijdnxjtgb&dl=0)
 
 ## Why it matters
 

@@ -7,15 +7,10 @@ tags:
   - political-economy
   - institutions
   - governance
-publication_id: ammons-2024-revolutions-corruption
 status: verified
 ---
 
 # Revolutions and corruption
-
-Explainer of Ammons et al. (2024), *Public Choice*. Not the journal article.
-
-**Citation**: Ammons, J., & Shakya, S. (2024). Revolutions and corruption. *Public Choice*. [Download](https://link.springer.com/article/10.1007/s11127-024-01173-1)
 
 ## Facts
 
@@ -38,10 +33,6 @@ Revolutionary campaigns since 1900; corruption measures from Varieties of Democr
 ### Research design (plain language)
 
 Empirical analysis testing three hypotheses: revolutions increase, decrease, or have no effect on corruption. Education moderation effects examined for heterogeneous impacts.
-
-### PDF or DOI
-
-[Publisher page](https://link.springer.com/article/10.1007/s11127-024-01173-1)
 
 ## Why it matters
 

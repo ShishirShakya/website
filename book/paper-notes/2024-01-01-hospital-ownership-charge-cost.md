@@ -8,15 +8,10 @@ tags:
   - institutional
   - hospital-pricing
   - ownership
-publication_id: beniwal-2024-hospital-ownership-charge-cost
 status: verified
 ---
 
 # Hospital ownership changes and charge-to-cost shifts
-
-Explainer of Beniwal et al. (2024), *Economics Letters*. Not the journal article.
-
-**Citation**: Beniwal, S., & Shakya, S. (2024). Hospital ownership changes and charge-to-cost shifts. *Economics Letters*. [Free PDF](https://www.dropbox.com/scl/fi/nob6hng0eydoob8ja7d1h/HospitalOwnershipChangeAndCostAnalysis.pdf?rlkey=2qaufyd6evfcatbbtmcwxnex8&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ National Academy for State Health Policy Hospital Cost Tool database, 2011-2022,
 ### Research design (plain language)
 
 Generalized difference-in-differences with hospital and year fixed effects comparing CCR before and after ownership changes. Treatment group: hospitals experiencing ownership transitions. Comparison group: hospitals maintaining constant ownership. Event study framework examines dynamic treatment effects over time, testing for parallel pre-trends. Analysis examines transitions between each ownership type pair (governmental-for-profit, governmental-non-profit, for-profit-non-profit, within-type moves).
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/nob6hng0eydoob8ja7d1h/HospitalOwnershipChangeAndCostAnalysis.pdf?rlkey=2qaufyd6evfcatbbtmcwxnex8&dl=0)
 
 ## Why it matters
 

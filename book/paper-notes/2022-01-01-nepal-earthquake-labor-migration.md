@@ -8,15 +8,10 @@ tags:
   - labor
   - migration
   - natural-disasters
-publication_id: shakya-2022-nepal-earthquake-labor-migration
 status: verified
 ---
 
 # Natural disasters and labor migration in Nepal
-
-Explainer of Shakya et al. (2022), *World Development*. Not the journal article.
-
-**Citation**: Shakya, S., Basnet, S., & Paudel, J. (2022). Natural disasters and labor migration: Evidence from Nepal's earthquake. *World Development*. [Free PDF](https://www.dropbox.com/scl/fi/883lv35mzgnhdfnlmyeqt/Natural-disasters-and-labor-migration-Evidence-from-Nepal-s-earthquake.pdf?rlkey=8in4xafkl8su5e950dpn0uqrn&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ Natural disasters disrupt economic livelihoods. One household response is labor 
 ### Research design (plain language)
 
 Difference-in-differences research design exploiting plausibly exogenous variation in earthquake severity across districts. Interactive fixed effects (Bai 2009) augmented within DID framework to control for nationwide time trends and time-varying unobserved group differences. Compares pre- and post-earthquake migration trends between affected and unaffected districts.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/883lv35mzgnhdfnlmyeqt/Natural-disasters-and-labor-migration-Evidence-from-Nepal-s-earthquake.pdf?rlkey=8in4xafkl8su5e950dpn0uqrn&dl=0)
 
 ## Why it matters
 

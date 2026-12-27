@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import Pub from '../components/Pub.astro';
+import Section from '../components/Section.astro';
+import { publications, essay, essayUrl } from '../lib/content.mjs';
+
+const courses = [
+  { group: 'Econometrics and statistics', items: [
+    ['Applied Econometrics', 'Appalachian State University'],
+    ['Forecasting and Time Series Models', 'Appalachian State University, including the MBA program'],
+    ['Business and Economic Statistics II', 'Appalachian State University'],
+    ['Elementary Business and Economic Statistics', 'West Virginia University'],
+  ] },
+  { group: 'Data and analytics', items: [
+    ['Economic Analysis of Big Data', 'Shippensburg University'],
+    ['Data Analytics', 'Shippensburg University'],
+    ['Portfolio Optimization', 'Shippensburg University'],
+  ] },
+  { group: 'Economics', items: [
+    ['Principles of Microeconomics', 'Appalachian State University and Shippensburg University'],
+    ['Principles of Macroeconomics', 'Shippensburg University and West Virginia University'],
+    ['Principles of Economics', 'Shippensburg University'],
+    ['Regional Economics', 'Shippensburg University'],
+    ['Managerial Economics', 'Shippensburg University'],
+  ] },
+];
+const edu = publications.filter((p) => p.topics.includes('education'));
+const views = ['2026-09-12-stop-policing-ai-use', '2026-09-06-road-from-2022-to-2028', '2026-09-06-fuqed', '2026-08-31-economics-minor'].map(essay);
+const menteePapers = publications.filter((p) => /Kanimian|Nepal, T\.|Beniwal|Bretschneider Fries|Ammons/.test(p.authors));
+---
+<Base title="Teaching" description="Courses, open course materials, assessment approach, education research, and mentorship by Shishir Shakya.">
+  <h1>Teaching</h1>
+  <p class="lede">I teach quantitative economics and study how course design and assessment affect what students learn.</p>
+  <ul class="jump">
+    <li><a href="#materials">Open materials</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#assessment">Assessment</a></li>
+    <li><a href="#education-research">Education research</a></li>
+    <li><a href="#mentorship">Mentorship</a></li>
+  </ul>
+
+  <h2 id="materials">Open course materials</h2>
+  <ul class="cards">
+    <li class="card">
+      <p class="kicker">Course modules</p>
+      <h3><a href="https://econ2200.netlify.app/">Business Statistics and Economics: NOAA Data Modules (STAT2200)</a></h3>
+      <p>Open-access modules developed through the Cloud Analytics Faculty Fellows program.</p>
+    </li>
+    <li class="card">
+      <p class="kicker">Course text</p>
+      <h3><a href="https://mhdm.netlify.app/">Mostly Handsdirty Metrics</a></h3>
+      <p>An open-access course text under development.</p>
+    </li>
+    <li class="card">
+      <p class="kicker">Assessment tool</p>
+      <h3><a href="/tools/#mymeritguide">MyMeritGuide</a></h3>
+      <p>AI-assisted online oral exams, free for teachers.</p>
+    </li>
+  </ul>
+
+  <h2 id="courses">Courses taught</h2>
+  <ul class="cards">
+    {courses.map((c) => (
+      <li class="card">
+        <h3>{c.group}</h3>
+        <ul class="plain-list">
+          {c.items.map(([name, where]) => <li><span class="ui">{name}</span><p class="muted small">{where}</p></li>)}
+        </ul>
+      </li>
+    ))}
+  </ul>
+
+  <h2 id="assessment">Assessment approach</h2>
+  <div class="prose">
+    <p>I focus on the essential core of concepts and methods in each course, and I use oral and written examinations to see what students understand. In my classes, students defend that core out loud every two or three lectures.</p>
+  </div>
+  <h3>My views on teaching and AI</h3>
+  <ul class="plain-list">
+    {views.map((e) => <li><a href={essayUrl(e.slug)}>{e.title}</a><p class="muted">{e.description}</p></li>)}
+  </ul>
+
+  <h2 id="education-research">Education research</h2>
+  <ul class="pub-list">{edu.map((p) => <Pub pub={p} />)}</ul>
+
+  <h2 id="mentorship">Mentorship</h2>
+  <Section name="mentorship" />
+  <details>
+    <summary>Publications with mentees ({menteePapers.length})</summary>
+    <ul class="pub-list">{menteePapers.map((p) => <Pub pub={p} />)}</ul>
+  </details>
+</Base>

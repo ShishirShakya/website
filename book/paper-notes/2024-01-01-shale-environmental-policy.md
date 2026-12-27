@@ -8,15 +8,10 @@ tags:
   - environmental-policy
   - regulation
   - firm-behavior
-publication_id: scarcioffolo-2024-shale-environmental-policy
 status: verified
 ---
 
 # Firm responsiveness to environmental policy in shale production
-
-Explainer of Scarcioffolo et al. (2024), *Applied Economics Letters*. Not the journal article.
-
-**Citation**: Scarcioffolo, A., Mugabe, D., & Shakya, S. (2024). Stuck in the middle: The conundrum of firms' responsiveness to environmental policy in shale production. *Applied Economics Letters*. [Free PDF](https://www.dropbox.com/scl/fi/w5kh21t0f5q2uiqjpei98/Stuck-in-the-middle-the-conundrum-of-firms-responsiveness-to-environmental-policy-in-shale-production.pdf?rlkey=j0hb5mevqm08lm11dp9zjscdn&dl=0)
 
 ## Facts
 
@@ -39,10 +34,6 @@ West Virginia and Pennsylvania administrative drilling data, 2011-2013, capturin
 ### Research design (plain language)
 
 Analysis of firm responses to exogenous bond requirement policy changes using administrative drilling data. Exploits natural variation in policy timing and stringency between states and within time periods. Compares pre- and post-policy drilling activity patterns, well abandonment rates, and new drilling volume to identify behavioral responses.
-
-### PDF or DOI
-
-[Free PDF](https://www.dropbox.com/scl/fi/w5kh21t0f5q2uiqjpei98/Stuck-in-the-middle-the-conundrum-of-firms-responsiveness-to-environmental-policy-in-shale-production.pdf?rlkey=j0hb5mevqm08lm11dp9zjscdn&dl=0)
 
 ## Why it matters
 
