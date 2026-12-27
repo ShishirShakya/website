@@ -1,17 +1,27 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { essays, formatDate } from '../../lib/content.mjs';
+import { essays, essayUrl, formatDate, topicPages, topicUrl } from '../../lib/content.mjs';
+import { essaySchema } from '../../lib/schema.mjs';
 
 export function getStaticPaths() {
   return essays.map((e) => ({ params: { slug: e.slug }, props: { e } }));
 }
 const { e } = Astro.props;
+const topic = topicPages.find((t) => t.essays?.includes(e.slug));
+const others = (topic ? topic.essayItems : essays).filter((o) => o !== e).slice(0, 3);
 ---
-<Base title={e.title} description={e.description}>
+<Base title={e.title} description={e.description} jsonld={essaySchema(e)} ogType="article">
   <article>
     <p class="kicker"><a href="/writing/">Grain of Salt</a></p>
     <h1>{e.title}</h1>
     <p class="muted small ui"><time datetime={e.date}>{formatDate(e.date)}</time>. A personal view, not a research claim.</p>
     <div class="prose" set:html={e.html} />
   </article>
+  <aside aria-labelledby="more-writing">
+    <h2 id="more-writing">More writing</h2>
+    {topic && <p class="ui"><a href={topicUrl(topic.slug)}>Research on {topic.title}</a></p>}
+    <ul class="plain-list">
+      {others.map((o) => <li><a href={essayUrl(o.slug)}>{o.title}</a></li>)}
+    </ul>
+  </aside>
 </Base>

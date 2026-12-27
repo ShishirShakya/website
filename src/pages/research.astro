@@ -1,22 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
+import { collectionSchema } from '../lib/schema.mjs';
 import Pub from '../components/Pub.astro';
 import Section from '../components/Section.astro';
-import { publications, workingPapers, topics, fundedOnly } from '../lib/content.mjs';
+import { publications, workingPapers, topics, fundedOnly, topicPages, topicUrl } from '../lib/content.mjs';
 
 const rr = workingPapers.filter((p) => p.status === 'revise-and-resubmit');
 const ur = workingPapers.filter((p) => p.status === 'under-review');
 const chapters = (s) => s.split('## Books under development')[0];
 ---
-<Base title="Research" description="Working papers and publications by Shishir Shakya on healthcare regulation, substance use policy, institutions, and education.">
+<Base title="Economics research and publications" jsonld={collectionSchema('Research', '/research/', publications)} description="Working papers and publications by Shishir Shakya on healthcare regulation, substance use policy, institutions, and education.">
   <h1>Research</h1>
   <p class="lede">I study how regulation and market structure shape healthcare labor markets, licensing and scope of practice, substance use policy, and patient outcomes. My work also covers political institutions and economics education.</p>
   <ul class="jump">
+    <li><a href="#topics">Topics</a></li>
     <li><a href="#working-papers">Working papers</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#book-chapters">Book chapters</a></li>
     <li><a href="#funding">Funding</a></li>
   </ul>
+
+  <h2 id="topics">Research by topic</h2>
+  <ul class="links">{topicPages.map((t) => <li><a href={topicUrl(t.slug)}>{t.title}</a></li>)}</ul>
 
   <h2 id="working-papers">Working papers</h2>
   <h3>Revise and resubmit</h3>

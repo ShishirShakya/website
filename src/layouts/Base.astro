@@ -3,11 +3,16 @@ import '../styles/global.css';
 import fonts from '../styles/fonts.css?raw';
 import { site } from '../lib/content.mjs';
 
-const { title, description = site.description, noindex = false, jsonld } = Astro.props;
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name}, ${site.role}`;
+const { title, description: rawDescription = site.description, noindex = false, jsonld, ogType = 'website' } = Astro.props;
+const fullTitle = !title
+  ? `${site.name}, Health and Applied Economist`
+  : title.length > 48 ? title : `${title} | ${site.name}`;
+const description = rawDescription.length > 160
+  ? `${rawDescription.slice(0, 157).replace(/[\s,;:]+\S*$/, '')}...`
+  : rawDescription;
 const pathname = Astro.url.pathname;
 const canonical = new URL(pathname, site.url).href;
-const image = new URL('/files/headshot.webp', site.url).href;
+const image = new URL('/og.png', site.url).href;
 const nav = [
   ['/', 'Home'],
   ['/research/', 'Research'],
@@ -17,7 +22,8 @@ const nav = [
   ['/writing/', 'Writing'],
   ['/cv/', 'CV'],
 ];
-const current = (href) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
+const current = (href) =>
+  href === '/' ? pathname === '/' : pathname.startsWith(href) || (href === '/research/' && pathname.startsWith('/topics/'));
 ---
 <!doctype html>
 <html lang="en">
@@ -27,18 +33,23 @@ const current = (href) => (href === '/' ? pathname === '/' : pathname.startsWith
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={image} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${site.name}, ${site.role}, ${site.affiliation}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="author" content={site.name} />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name}: research and writing`} href="/feed.xml" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" href="/fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <style is:inline set:html={fonts}></style>
-    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld).replace(/</g, '\\u003c')} />}
     <script is:inline>
       (function () {
         var d = document.documentElement;
@@ -74,6 +85,9 @@ const current = (href) => (href === '/' ? pathname === '/' : pathname.startsWith
           <li><a href={site.cv}>CV (PDF)</a></li>
           <li><a href={site.scholar}>Google Scholar</a></li>
           <li><a href={site.orcid}>ORCID</a></li>
+          <li><a href="https://ideas.repec.org/f/psh1252.html">RePEc</a></li>
+          <li><a href="/topics/">Topics</a></li>
+          <li><a href="/feed.xml">RSS</a></li>
         </ul>
       </div>
     </footer>

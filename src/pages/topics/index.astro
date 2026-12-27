@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { topicPages, topicUrl } from '../../lib/content.mjs';
+import { pageSchema } from '../../lib/schema.mjs';
+---
+<Base title="Research topics" description="Research by Shishir Shakya on scope of practice, Certificate-of-Need laws, opioid policy, mental health access, and AI in education." jsonld={pageSchema('Research topics', '/topics/')}>
+  <h1>Research topics</h1>
+  <p class="lede">The questions my research addresses, with the evidence for each.</p>
+  <ul class="cards">
+    {topicPages.map((t) => (
+      <li class="card">
+        <h2 class="card-title"><a href={topicUrl(t.slug)}>{t.title}</a></h2>
+        <p class="muted">{t.question}</p>
+      </li>
+    ))}
+  </ul>
+</Base>

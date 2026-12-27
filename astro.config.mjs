@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,7 +15,22 @@ const copies = [
   ['book/images', 'book/images'],
   ['book/paper-notes/images', 'book/paper-notes/images'],
   ['book/cv/cv.pdf', 'cv.pdf'],
+  // The previous site's CV address, which search engines still index.
+  ['book/cv/cv.pdf', 'build/cv-2e88f2601aed64f2ff6cbc6e0b82cc7d.pdf'],
 ];
+
+function lastModified(page) {
+  const note = page.match(/^\/policy\/notes\/([^/]+)\/$/);
+  const essay = page.match(/^\/writing\/([^/]+)\/$/);
+  const sources = note ? [`book/paper-notes/${note[1]}.md`, 'data/publications.yml']
+    : essay ? [`book/grain-of-salt/${essay[1]}.md`]
+    : ['src', 'data', 'book'];
+  try {
+    return execFileSync('git', ['log', '-1', '--format=%cs', '--', ...sources], { encoding: 'utf8' }).trim();
+  } catch {
+    return '';
+  }
+}
 
 const types = {
   '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.avif': 'image/avif',
@@ -67,11 +83,14 @@ const siteAssets = {
         const target = path.join(out, from, 'index.html');
         fs.mkdirSync(path.dirname(target), { recursive: true });
         const canonical = origin + to.split(/[?#]/)[0];
-        fs.writeFileSync(target, `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved</title><meta name="robots" content="noindex"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">This page has moved.</a></p></body></html>\n`);
+        fs.writeFileSync(target, `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved</title><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">This page has moved.</a></p></body></html>\n`);
       }
 
       fs.writeFileSync(path.join(out, 'sitemap.xml'),
-        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${origin}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => {
+          const mod = lastModified(p);
+          return `  <url><loc>${origin}${p}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`;
+        }).join('\n')}\n</urlset>\n`);
       fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
       fs.writeFileSync(path.join(out, '.nojekyll'), '');
     },
